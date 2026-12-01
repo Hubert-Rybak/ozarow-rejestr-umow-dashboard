@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T16:55:28.171Z",
+  "fetchedAt": "2026-12-01T23:52:52.615Z",
   "source": "https://rejestrumow.gov.pl/api-dp/v1/agreements/search",
   "detailSource": "https://rejestrumow.gov.pl/api-dp/v1/agreement",
   "filter": {
@@ -5390,12 +5390,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "23.11.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "01.12.2026",
       "wartoscPrzedmiotuUmowy": 3703.7,
       "przedmiotUmowy": "Doposażenie terenów rekreacyjnych we wsi Wolskie",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/1ecb7e98-a7d0-4419-b117-7a2a3a993855",
-      "detailsFetchedAt": "2026-11-27T14:04:39.350Z",
+      "detailsFetchedAt": "2026-12-01T23:52:40.852Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -5455,12 +5455,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "23.11.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "01.12.2026",
       "wartoscPrzedmiotuUmowy": 1543.11,
       "przedmiotUmowy": "Strefa Street Workout we wsi Wolskie",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/200eceed-ee5e-4ebd-99c3-e4af661184e2",
-      "detailsFetchedAt": "2026-11-27T14:04:43.923Z",
+      "detailsFetchedAt": "2026-12-01T23:52:41.497Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -5520,12 +5520,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "23.11.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "01.12.2026",
       "wartoscPrzedmiotuUmowy": 10569.11,
       "przedmiotUmowy": "FS Pogroszew Kolonia - Wydarzenie kulturalne mieszkańców wsi Pogroszew Kolonia",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/9800fd8b-ffaa-4c69-8b75-2d3cf901f86e",
-      "detailsFetchedAt": "2026-11-23T15:58:45.887Z",
+      "detailsFetchedAt": "2026-12-01T23:52:36.490Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -5576,7 +5576,7 @@
         "numerUmowy": "WIR.7014.500.2026.RF",
         "okres": "8 dni",
         "dataPublikacji": "23.11.2026",
-        "dataModyfikacji": "23.11.2026",
+        "dataModyfikacji": null,
         "finansowanaZeSrodkow": false
       }
     },
@@ -6170,12 +6170,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "22.09.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "01.12.2026",
       "wartoscPrzedmiotuUmowy": 5000,
       "przedmiotUmowy": "Demontaż 50 szt. koszy na terenie Gminy Ożarów Mazowiecki",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/da212eb1-017d-4e63-80ac-5b54c650e7f7",
-      "detailsFetchedAt": "2026-11-21T13:37:19.033Z",
+      "detailsFetchedAt": "2026-12-01T23:52:35.846Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -6226,7 +6226,7 @@
         "numerUmowy": "WIR.7014.383.2026.MM",
         "okres": "65 dni",
         "dataPublikacji": "24.09.2026",
-        "dataModyfikacji": "24.09.2026",
+        "dataModyfikacji": null,
         "finansowanaZeSrodkow": false
       }
     },
@@ -7600,12 +7600,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "19.10.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "01.12.2026",
       "wartoscPrzedmiotuUmowy": 81300,
       "przedmiotUmowy": "Rozbudowa placu zabaw przy Przedszkolu w Józefowie - żagle przeciwsłoneczne",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/7babe4b6-9974-44af-bc07-b8ce36b97b9a",
-      "detailsFetchedAt": "2026-11-24T15:56:35.537Z",
+      "detailsFetchedAt": "2026-12-01T23:52:39.563Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -7656,7 +7656,7 @@
         "numerUmowy": "WIiR.7014.388.2026.MM",
         "okres": "63 dni",
         "dataPublikacji": "10.11.2026",
-        "dataModyfikacji": "10.11.2026",
+        "dataModyfikacji": null,
         "finansowanaZeSrodkow": false
       }
     },
@@ -11066,12 +11066,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "10.11.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "01.12.2026",
       "wartoscPrzedmiotuUmowy": 31707.32,
       "przedmiotUmowy": "Strefa aktywnego wypoczynku ze stołami do tenisa stołowego - Obszar nr 12 Sołectwa",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/653b4991-c996-41ae-9524-f986a030b319",
-      "detailsFetchedAt": "2026-11-19T14:26:08.730Z",
+      "detailsFetchedAt": "2026-12-01T23:52:35.197Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -11122,7 +11122,7 @@
         "numerUmowy": "WIiR.7014.472.2026.MM",
         "okres": "21 dni",
         "dataPublikacji": "18.11.2026",
-        "dataModyfikacji": "18.11.2026",
+        "dataModyfikacji": null,
         "finansowanaZeSrodkow": false
       }
     },
@@ -11326,12 +11326,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "09.11.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "01.12.2026",
       "wartoscPrzedmiotuUmowy": 7900,
       "przedmiotUmowy": "Zmiana sposobu zasilania instalacji elektrycznej.",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/9f47d6e6-91b7-4e3f-8997-a3d9c01924c9",
-      "detailsFetchedAt": "2026-11-19T14:26:03.499Z",
+      "detailsFetchedAt": "2026-12-01T23:52:34.536Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -11382,7 +11382,7 @@
         "numerUmowy": "WIR.7014.487.2026.RF",
         "okres": "22 dni",
         "dataPublikacji": "19.11.2026",
-        "dataModyfikacji": "19.11.2026",
+        "dataModyfikacji": null,
         "finansowanaZeSrodkow": false
       }
     },
@@ -11456,12 +11456,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "09.11.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "01.12.2026",
       "wartoscPrzedmiotuUmowy": 9327.67,
       "przedmiotUmowy": "Wysypanie i utwardzenie kruszywem kamiennym poboczy ul. Wieruchowskiej",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/466f33e7-b326-4915-aec6-271f17f1f510",
-      "detailsFetchedAt": "2026-11-26T15:16:29.557Z",
+      "detailsFetchedAt": "2026-12-01T23:52:40.212Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -12283,7 +12283,7 @@
       "przedmiotUmowy": "Dotacja celowa dla Miasta Pruszków",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/17191230-2ae7-4bc3-bbf4-7e14bc0943f3",
-      "detailsFetchedAt": "2026-11-17T14:24:15.153Z",
+      "detailsFetchedAt": "2026-12-01T23:52:48.764Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -12376,7 +12376,7 @@
         "numerUmowy": "WIR.7014.465.2026",
         "okres": "71 dni",
         "dataPublikacji": "17.11.2026",
-        "dataModyfikacji": "17.11.2026",
+        "dataModyfikacji": null,
         "finansowanaZeSrodkow": false
       }
     },
@@ -12390,7 +12390,7 @@
       "przedmiotUmowy": "Naprawa odwodnień",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/92c0f1a0-bb14-49fe-a20c-1de59e48be6e",
-      "detailsFetchedAt": "2026-11-17T14:25:43.960Z",
+      "detailsFetchedAt": "2026-12-01T23:52:51.329Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -12441,7 +12441,7 @@
         "numerUmowy": "WIR.7014.479.2026.TM",
         "okres": "12 dni",
         "dataPublikacji": "09.11.2026",
-        "dataModyfikacji": "17.11.2026",
+        "dataModyfikacji": null,
         "finansowanaZeSrodkow": false
       }
     },
@@ -13105,7 +13105,7 @@
       "przedmiotUmowy": "Utwardzenie części działek",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/9f6f5347-4e5e-4d0d-b022-2028ac2f3636",
-      "detailsFetchedAt": "2026-11-17T14:25:45.389Z",
+      "detailsFetchedAt": "2026-12-01T23:52:52.608Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -13156,7 +13156,7 @@
         "numerUmowy": "WIR.7014.476.2026.TM",
         "okres": "23 dni",
         "dataPublikacji": "10.11.2026",
-        "dataModyfikacji": "17.11.2026",
+        "dataModyfikacji": null,
         "finansowanaZeSrodkow": false
       }
     },
@@ -14860,7 +14860,7 @@
       "przedmiotUmowy": "Zakup karmników dla ptaków, domków dla wiewiórek oraz hotelików dla owadów.",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/966c5b1e-4aeb-4eeb-a5bd-29e86ccb8564",
-      "detailsFetchedAt": "2026-11-17T14:24:17.319Z",
+      "detailsFetchedAt": "2026-12-01T23:52:50.044Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -14911,7 +14911,7 @@
         "numerUmowy": "Zlecenie25/2026",
         "okres": "26 dni",
         "dataPublikacji": "17.11.2026",
-        "dataModyfikacji": "17.11.2026",
+        "dataModyfikacji": null,
         "finansowanaZeSrodkow": false
       }
     },
@@ -14925,7 +14925,7 @@
       "przedmiotUmowy": "udrożnienie kanalizacji deszczowej na terenie gminy Ożarów Mazowiecki",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/9d8507e1-1711-46e0-bf5b-6ab447d733d6",
-      "detailsFetchedAt": "2026-11-17T14:25:44.673Z",
+      "detailsFetchedAt": "2026-12-01T23:52:51.966Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -14976,7 +14976,7 @@
         "numerUmowy": "WIiR.7014.481.2026.MM",
         "okres": null,
         "dataPublikacji": "10.11.2026",
-        "dataModyfikacji": "17.11.2026",
+        "dataModyfikacji": null,
         "finansowanaZeSrodkow": false
       }
     },
@@ -14990,7 +14990,7 @@
       "przedmiotUmowy": "Opracowanie dokumentacji techniczno-prawnej wraz ze wszystkimi uzgodnieniami na wykonanie instalacji elektroenergetycznej w związku z planowanym utworzeniem terenów rekreacyjno-edukacyjnych oraz rewitalizacją stawów w Umiastowie- ul. Umiastowska 43, dla dz. nr ew. 20/17 obręb 0023 Umiastów.",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/1bb5e350-a44d-4e0f-a474-e22303571bf2",
-      "detailsFetchedAt": "2026-11-17T14:24:16.608Z",
+      "detailsFetchedAt": "2026-12-01T23:52:49.407Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -15041,7 +15041,7 @@
         "numerUmowy": "WOŚiR.272.28.2026",
         "okres": "75 dni",
         "dataPublikacji": "17.11.2026",
-        "dataModyfikacji": "17.11.2026",
+        "dataModyfikacji": null,
         "finansowanaZeSrodkow": false
       }
     },
@@ -15770,7 +15770,7 @@
       "przedmiotUmowy": "Wykonanie usługi konserwacji, oczyszczania i pielęgnacji nawierzchni piaskowej - na placu zabaw w Wolicy - na placu zabaw Osiedle Zientarówka Zakres prac: - usunięcie zanieczyszczeń stałych, takich jak: liście, gałęzie, kamienie, szkło, odpady komunalne oraz elementy niebezpieczne, - wygrabienie i przesianie warstwy piasku w celu eliminacji drobnych zanieczyszczeń. - dosypanie piasku w miejscach ubytków - uporządkowanie strefy wokół urządzeń zabawowych, - wywóz i utylizacja zebranych odpadów",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/f3436f21-de94-41d4-a627-4e0856717c19",
-      "detailsFetchedAt": "2026-11-17T14:25:43.249Z",
+      "detailsFetchedAt": "2026-12-01T23:52:50.686Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -15821,7 +15821,7 @@
         "numerUmowy": "WIR.7014.344.2026",
         "okres": null,
         "dataPublikacji": "02.09.2026",
-        "dataModyfikacji": "17.11.2026",
+        "dataModyfikacji": null,
         "finansowanaZeSrodkow": false
       }
     },
