@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-01T23:52:52.665Z",
+  "checkedAt": "2026-12-03T05:01:28.247Z",
   "links": [
     {
       "nip": "1130122021",
@@ -5559,6 +5559,23 @@
         {
           "lastMasked": "O******",
           "firstMasked": "A***",
+          "funkcja": "wspólnik"
+        }
+      ]
+    },
+    {
+      "nip": "7292701893",
+      "krs": "0000428092",
+      "name": "MAXUS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+      "persons": [
+        {
+          "lastMasked": "P**",
+          "firstMasked": "M******",
+          "funkcja": "PREZES ZARZĄDU"
+        },
+        {
+          "lastMasked": "M********",
+          "firstMasked": "A*********",
           "funkcja": "wspólnik"
         }
       ]

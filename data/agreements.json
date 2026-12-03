@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T23:52:52.615Z",
+  "fetchedAt": "2026-12-03T05:01:26.071Z",
   "source": "https://rejestrumow.gov.pl/api-dp/v1/agreements/search",
   "detailSource": "https://rejestrumow.gov.pl/api-dp/v1/agreement",
   "filter": {
@@ -8,9 +8,9 @@
       "regon": "013271269"
     }
   },
-  "totalElements": 246,
-  "totalMatchingElements": 246,
-  "totalVisibleElements": 246,
+  "totalElements": 250,
+  "totalMatchingElements": 250,
+  "totalVisibleElements": 250,
   "detailsPending": 0,
   "agreements": [
     {
@@ -4801,6 +4801,266 @@
       }
     },
     {
+      "idUmowy": "0b15d2c7-868f-48de-8e08-33bdf60563d7",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "24.11.2026",
+      "dataZakonczeniaUmowy": null,
+      "wartoscPrzedmiotuUmowy": 34726.5,
+      "przedmiotUmowy": "Świadczenie usług ochrony mienia budynków należących do Gminy Ożarów Mazowiecki w zakresie usługi monitorowania obiektów wraz z przeglądem i konserwacją systemu",
+      "statusUmowy": "Aktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/0b15d2c7-868f-48de-8e08-33bdf60563d7",
+      "detailsFetchedAt": "2026-12-03T05:01:07.720Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Przedsiębiorca",
+          "nazwa": "MAXUS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+          "nip": "7292701893",
+          "regon": "101446019",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": "ul. 3 Maja",
+            "numerNieruchomosci": "64/66N",
+            "numerLokalu": null,
+            "wojewodztwo": "ŁÓDZKIE",
+            "powiat": "Łódź",
+            "gminaMiastoDzielnica": "Łódź-Górna",
+            "miejscowosc": "Łódź",
+            "kodPocztowy": "93-408"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "RZP.272.48.59.D.2026",
+        "okres": "1 rok",
+        "dataPublikacji": "02.12.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
+      "idUmowy": "15d1dda3-9039-47ff-b891-56484c95c0fe",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "24.11.2026",
+      "dataZakonczeniaUmowy": null,
+      "wartoscPrzedmiotuUmowy": 291715.12,
+      "przedmiotUmowy": "Świadczenie usług ochrony mienia budynków należących do Gminy Ożarów Mazowiecki - pełnienie prewencyjnych czynności ochrony fizycznej mienia stanowiącego własność Zamawiającego na terenie budynku położonego w Ożarowie Mazowieckim przy ul. Konotopskiej 4,",
+      "statusUmowy": "Aktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/15d1dda3-9039-47ff-b891-56484c95c0fe",
+      "detailsFetchedAt": "2026-12-03T05:01:08.385Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Przedsiębiorca",
+          "nazwa": "MAXUS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+          "nip": "7292701893",
+          "regon": "101446019",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": "ul. 3 Maja",
+            "numerNieruchomosci": "64/66N",
+            "numerLokalu": null,
+            "wojewodztwo": "ŁÓDZKIE",
+            "powiat": "Łódź",
+            "gminaMiastoDzielnica": "Łódź-Górna",
+            "miejscowosc": "Łódź",
+            "kodPocztowy": "93-408"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "RZP.272.48.56.A.2026",
+        "okres": "1 rok",
+        "dataPublikacji": "02.12.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
+      "idUmowy": "3aa745d1-b0ad-46d0-adae-8bb70dabdae9",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "24.11.2026",
+      "dataZakonczeniaUmowy": null,
+      "wartoscPrzedmiotuUmowy": 12000,
+      "przedmiotUmowy": "Świadczenie usług ochrony mienia budynków należących do Gminy Ożarów Mazowiecki - nadzór wizyjny",
+      "statusUmowy": "Aktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/3aa745d1-b0ad-46d0-adae-8bb70dabdae9",
+      "detailsFetchedAt": "2026-12-03T05:01:09.042Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Przedsiębiorca",
+          "nazwa": "MAXUS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+          "nip": "7292701893",
+          "regon": "101446019",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": "ul. 3 Maja",
+            "numerNieruchomosci": "64/66N",
+            "numerLokalu": null,
+            "wojewodztwo": "ŁÓDZKIE",
+            "powiat": "Łódź",
+            "gminaMiastoDzielnica": "Łódź-Górna",
+            "miejscowosc": "Łódź",
+            "kodPocztowy": "93-408"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "RZP.272.48.60.D.2026",
+        "okres": "1 rok",
+        "dataPublikacji": "02.12.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
+      "idUmowy": "db250788-c032-41f0-8ee2-ee2ec36936e0",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "24.11.2026",
+      "dataZakonczeniaUmowy": null,
+      "wartoscPrzedmiotuUmowy": 87889.17,
+      "przedmiotUmowy": "Świadczenie usług ochrony mienia budynków należących do gminy Ożarów Mazowiecki - pełnienie prewencyjnych czynności ochrony fizycznej mienia stanowiącego własność Zamawiającego na terenie Ożarowskich Basenów Letnich przy ul. Sochaczewskiej 216 w Kręczkach",
+      "statusUmowy": "Aktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/db250788-c032-41f0-8ee2-ee2ec36936e0",
+      "detailsFetchedAt": "2026-12-03T05:01:09.721Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Przedsiębiorca",
+          "nazwa": "MAXUS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+          "nip": "7292701893",
+          "regon": "101446019",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": "ul. 3 Maja",
+            "numerNieruchomosci": "64/66N",
+            "numerLokalu": null,
+            "wojewodztwo": "ŁÓDZKIE",
+            "powiat": "Łódź",
+            "gminaMiastoDzielnica": "Łódź-Górna",
+            "miejscowosc": "Łódź",
+            "kodPocztowy": "93-408"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "RZP.272.48.58.C.2026",
+        "okres": "92 dni",
+        "dataPublikacji": "02.12.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
       "idUmowy": "6dd87f73-ff44-413c-99d3-4dc8c58d791e",
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
@@ -7280,7 +7540,7 @@
       "przedmiotUmowy": "Wykonanie szczepień przeciw krztuścowi",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/ffe37694-008e-4cb5-9407-e0bbd0e6f0b9",
-      "detailsFetchedAt": "2026-11-18T13:58:39.689Z",
+      "detailsFetchedAt": "2026-12-03T05:01:18.030Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -7331,7 +7591,7 @@
         "numerUmowy": "WSS/35/2026",
         "okres": "57 dni",
         "dataPublikacji": "18.11.2026",
-        "dataModyfikacji": "18.11.2026",
+        "dataModyfikacji": null,
         "finansowanaZeSrodkow": true
       }
     },
@@ -7540,7 +7800,7 @@
       "przedmiotUmowy": "FS Konotopa - Nasadzenie i pielęgnacja zieleni we wsi Konotopa.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/d9fbf174-072b-45c9-bb78-3e2f238c5d37",
-      "detailsFetchedAt": "2026-11-18T14:00:00.752Z",
+      "detailsFetchedAt": "2026-12-03T05:01:26.065Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -7591,7 +7851,7 @@
         "numerUmowy": "WIR.7014.428.2026.RF",
         "okres": "33 dni",
         "dataPublikacji": "12.11.2026",
-        "dataModyfikacji": "18.11.2026",
+        "dataModyfikacji": null,
         "finansowanaZeSrodkow": false
       }
     },
@@ -11136,7 +11396,7 @@
       "przedmiotUmowy": "Podział działki ewid. nr 76/33 obr Duchnice",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/8a0dcdbc-1350-48c2-8def-3473f0c3de1d",
-      "detailsFetchedAt": "2026-11-18T13:58:35.114Z",
+      "detailsFetchedAt": "2026-12-03T05:01:17.338Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -11187,7 +11447,7 @@
         "numerUmowy": "WGP.272.67.2026",
         "okres": "36 dni",
         "dataPublikacji": "18.11.2026",
-        "dataModyfikacji": "18.11.2026",
+        "dataModyfikacji": null,
         "finansowanaZeSrodkow": false
       }
     },
@@ -13365,7 +13625,7 @@
       "przedmiotUmowy": "Koncepcja zagospodarowania działki.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/1250d090-821a-414d-b281-84dbcc66ce3f",
-      "detailsFetchedAt": "2026-11-18T13:59:54.868Z",
+      "detailsFetchedAt": "2026-12-03T05:01:22.492Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -13416,7 +13676,7 @@
         "numerUmowy": "WIiR.7014.414.2026.RK",
         "okres": "42 dni",
         "dataPublikacji": "06.10.2026",
-        "dataModyfikacji": "18.11.2026",
+        "dataModyfikacji": null,
         "finansowanaZeSrodkow": false
       }
     },
@@ -13430,7 +13690,7 @@
       "przedmiotUmowy": "Wykonanie dokumentacji projektowo - kosztorysowej.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/9ef77434-4373-410b-8d46-0e8cea901c2c",
-      "detailsFetchedAt": "2026-11-18T13:59:57.753Z",
+      "detailsFetchedAt": "2026-12-03T05:01:25.406Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -13481,7 +13741,7 @@
         "numerUmowy": "WIiR.7014.413.2026.RK",
         "okres": "77 dni",
         "dataPublikacji": "06.10.2026",
-        "dataModyfikacji": "18.11.2026",
+        "dataModyfikacji": null,
         "finansowanaZeSrodkow": false
       }
     },
@@ -13950,7 +14210,7 @@
       "przedmiotUmowy": "Modernizacja oświetlenia ulicznego w miejscowości Józefów - Pumptrack",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/06021996-55e2-4f53-a437-f6af356a5c73",
-      "detailsFetchedAt": "2026-11-18T13:59:53.575Z",
+      "detailsFetchedAt": "2026-12-03T05:01:18.693Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -14001,7 +14261,7 @@
         "numerUmowy": "WIR.7014.470.2026.RF",
         "okres": "24 dni",
         "dataPublikacji": "05.11.2026",
-        "dataModyfikacji": "18.11.2026",
+        "dataModyfikacji": null,
         "finansowanaZeSrodkow": false
       }
     },
@@ -14015,7 +14275,7 @@
       "przedmiotUmowy": "Modernizacja szafy oświetlenia ulicznego oraz systemu sterowania w miejscowości Józefów.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/d4b066e7-d93f-4173-a3bf-bc6a5c69f067",
-      "detailsFetchedAt": "2026-11-18T13:59:54.222Z",
+      "detailsFetchedAt": "2026-12-03T05:01:19.366Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -14066,7 +14326,7 @@
         "numerUmowy": "WIR.7014.469.2026.RF",
         "okres": "24 dni",
         "dataPublikacji": "05.11.2026",
-        "dataModyfikacji": "18.11.2026",
+        "dataModyfikacji": null,
         "finansowanaZeSrodkow": false
       }
     },
