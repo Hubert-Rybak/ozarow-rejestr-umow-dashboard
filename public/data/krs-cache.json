@@ -8014,5 +8014,24 @@
       }
     ],
     "personsCheckedAt": "2026-11-30T16:55:31.754Z"
+  },
+  "7292701893": {
+    "checkedAt": "2026-12-03T05:01:26.924Z",
+    "name": "MAXUS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+    "krs": "0000428092",
+    "statusVat": "Czynny",
+    "persons": [
+      {
+        "lastMasked": "P**",
+        "firstMasked": "M******",
+        "funkcja": "PREZES ZARZĄDU"
+      },
+      {
+        "lastMasked": "M********",
+        "firstMasked": "A*********",
+        "funkcja": "wspólnik"
+      }
+    ],
+    "personsCheckedAt": "2026-12-03T05:01:28.245Z"
   }
 }
