@@ -8033,5 +8033,35 @@
       }
     ],
     "personsCheckedAt": "2026-12-03T05:01:28.245Z"
+  },
+  "5340025378": {
+    "checkedAt": "2026-12-04T06:01:36.801Z",
+    "name": "SPÓŁDZIELNIA MIESZKANIOWA \"OŻARÓW\"",
+    "krs": "0000087932",
+    "statusVat": "Czynny",
+    "persons": [
+      {
+        "lastMasked": "T**********",
+        "firstMasked": "L***",
+        "funkcja": "PREZES ZARZĄDU"
+      },
+      {
+        "lastMasked": "C******",
+        "firstMasked": "W*******",
+        "funkcja": "CZŁONEK ZARZĄDU"
+      },
+      {
+        "lastMasked": "K********",
+        "firstMasked": "M*****",
+        "funkcja": "CZŁONEK ZARZĄDU"
+      }
+    ],
+    "personsCheckedAt": "2026-12-04T06:01:38.312Z"
+  },
+  "9451954321": {
+    "checkedAt": "2026-12-04T06:01:37.289Z",
+    "name": "KRZYSZTOF WÓJCIK",
+    "krs": null,
+    "statusVat": "Czynny"
   }
 }
