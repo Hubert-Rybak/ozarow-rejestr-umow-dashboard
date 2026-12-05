@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04T06:01:38.314Z",
+  "checkedAt": "2026-12-05T14:34:51.839Z",
   "links": [
     {
       "nip": "1130122021",
@@ -571,7 +571,7 @@
     {
       "nip": "1182333468",
       "krs": "0001254781",
-      "name": "ADB.INVEST SPÓŁKA Z SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+      "name": "ADB.INVEST SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
       "persons": [
         {
           "lastMasked": "B*****",
@@ -581,6 +581,28 @@
         {
           "lastMasked": "B*****",
           "firstMasked": "A***",
+          "funkcja": "wspólnik"
+        }
+      ]
+    },
+    {
+      "nip": "1231350309",
+      "krs": "0000674981",
+      "name": "SANTAS, SAINTS AND CO. SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+      "persons": [
+        {
+          "lastMasked": "Ł********",
+          "firstMasked": "R****",
+          "funkcja": "PREZES ZARZĄDU"
+        },
+        {
+          "lastMasked": "Ł********",
+          "firstMasked": "K********",
+          "funkcja": "wspólnik"
+        },
+        {
+          "lastMasked": "Ł********",
+          "firstMasked": "R****",
           "funkcja": "wspólnik"
         }
       ]
