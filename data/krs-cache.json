@@ -963,6 +963,12 @@
     ],
     "personsCheckedAt": "2026-12-05T14:34:47.115Z"
   },
+  "1230014006": {
+    "checkedAt": "2026-12-07T16:59:41.703Z",
+    "name": "NADLEŚNICTWO CHOJNÓW",
+    "krs": null,
+    "statusVat": "Czynny"
+  },
   "1230059813": {
     "checkedAt": "2026-11-12T13:46:11.028Z",
     "name": "ANNA UTRATA",
@@ -4644,13 +4650,13 @@
     "statusVat": "Czynny"
   },
   "5341434512": {
-    "checkedAt": "2026-11-07T11:56:27.381Z",
+    "checkedAt": "2026-12-07T16:59:42.679Z",
     "name": "KRYSTYNA SZEWCZYK",
     "krs": null,
     "statusVat": "Czynny"
   },
   "5341524445": {
-    "checkedAt": "2026-11-07T11:56:28.386Z",
+    "checkedAt": "2026-12-07T16:59:43.651Z",
     "name": null,
     "krs": null,
     "statusVat": null
@@ -4662,7 +4668,7 @@
     "statusVat": "Czynny"
   },
   "5341688342": {
-    "checkedAt": "2026-11-07T11:56:28.886Z",
+    "checkedAt": "2026-12-07T16:59:43.651Z",
     "name": "MIROSŁAW OŚKO",
     "krs": null,
     "statusVat": "Czynny"
@@ -4686,13 +4692,13 @@
     "statusVat": "Czynny"
   },
   "5341964948": {
-    "checkedAt": "2026-11-07T11:56:31.102Z",
+    "checkedAt": "2026-12-07T16:59:44.141Z",
     "name": "ADAM SZWONDER",
     "krs": null,
     "statusVat": "Czynny"
   },
   "5342235364": {
-    "checkedAt": "2026-11-07T11:56:31.604Z",
+    "checkedAt": "2026-12-07T16:59:44.637Z",
     "name": "PAWEŁ DZIEDZICKI",
     "krs": null,
     "statusVat": "Czynny"
@@ -4704,13 +4710,13 @@
     "statusVat": "Czynny"
   },
   "5342359764": {
-    "checkedAt": "2026-11-07T11:56:32.641Z",
+    "checkedAt": "2026-12-07T16:59:45.139Z",
     "name": "RADOSŁAW WIETESKA",
     "krs": null,
     "statusVat": "Czynny"
   },
   "5342362973": {
-    "checkedAt": "2026-11-07T11:56:33.153Z",
+    "checkedAt": "2026-12-07T16:59:45.637Z",
     "name": "ARTUR GAŁĄZKA",
     "krs": null,
     "statusVat": "Czynny"
@@ -4746,7 +4752,7 @@
     "personsCheckedAt": "2026-11-07T11:56:47.262Z"
   },
   "5342590272": {
-    "checkedAt": "2026-11-07T11:56:34.689Z",
+    "checkedAt": "2026-12-07T16:59:46.127Z",
     "name": "PRI INSBUD-BIS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
     "krs": "0000760984",
     "statusVat": "Czynny",
@@ -4762,10 +4768,10 @@
         "funkcja": "wspólnik"
       }
     ],
-    "personsCheckedAt": "2026-11-07T11:56:47.733Z"
+    "personsCheckedAt": "2026-12-07T16:59:50.325Z"
   },
   "5342643672": {
-    "checkedAt": "2026-11-07T11:56:35.205Z",
+    "checkedAt": "2026-12-07T16:59:46.619Z",
     "name": "JPK INŻYNIERIA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
     "krs": "0000924531",
     "statusVat": "Czynny",
@@ -4778,6 +4784,11 @@
       {
         "lastMasked": "K***********",
         "firstMasked": "P****",
+        "funkcja": "PREZES ZARZĄDU"
+      },
+      {
+        "lastMasked": "K***********",
+        "firstMasked": "P****",
         "funkcja": "wspólnik"
       },
       {
@@ -4786,7 +4797,7 @@
         "funkcja": "wspólnik"
       }
     ],
-    "personsCheckedAt": "2026-11-07T11:56:48.204Z"
+    "personsCheckedAt": "2026-12-07T16:59:50.780Z"
   },
   "5361097644": {
     "checkedAt": "2026-11-07T11:56:35.704Z",
@@ -4819,7 +4830,7 @@
     "statusVat": "Czynny"
   },
   "5372056293": {
-    "checkedAt": "2026-11-07T11:56:36.761Z",
+    "checkedAt": "2026-12-07T16:59:47.123Z",
     "name": "IGA OLSZANOWSKA",
     "krs": null,
     "statusVat": "Czynny"
@@ -4843,7 +4854,7 @@
     "statusVat": null
   },
   "5540236252": {
-    "checkedAt": "2026-11-07T11:56:38.784Z",
+    "checkedAt": "2026-12-07T16:59:47.619Z",
     "name": "ZAKŁAD PRODUKCYJNO-USŁUGOWY ROMEX SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
     "krs": "0000112529",
     "statusVat": "Czynny",
@@ -4859,7 +4870,7 @@
         "funkcja": "wspólnik"
       }
     ],
-    "personsCheckedAt": "2026-11-07T11:56:49.164Z"
+    "personsCheckedAt": "2026-12-07T16:59:51.234Z"
   },
   "5591406439": {
     "checkedAt": "2026-11-07T11:56:39.288Z",
@@ -4874,7 +4885,7 @@
     "statusVat": "Czynny"
   },
   "5681254453": {
-    "checkedAt": "2026-11-07T11:56:40.348Z",
+    "checkedAt": "2026-12-07T16:59:48.119Z",
     "name": "RENATA MISZCZUK",
     "krs": null,
     "statusVat": "Czynny"
@@ -4886,7 +4897,7 @@
     "statusVat": "Czynny"
   },
   "5730008637": {
-    "checkedAt": "2026-11-07T11:56:41.525Z",
+    "checkedAt": "2026-12-07T16:59:48.619Z",
     "name": "PRZEDSIĘBIORSTWO SPECJALISTYCZNE 'BOCAR' SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
     "krs": "0000166850",
     "statusVat": "Czynny",
@@ -4907,7 +4918,7 @@
         "funkcja": "wspólnik"
       }
     ],
-    "personsCheckedAt": "2026-11-07T11:56:49.636Z"
+    "personsCheckedAt": "2026-12-07T16:59:51.706Z"
   },
   "5761586447": {
     "checkedAt": "2026-11-07T11:56:42.058Z",
@@ -4946,7 +4957,7 @@
     "statusVat": "Czynny"
   },
   "5811650680": {
-    "checkedAt": "2026-11-07T11:56:43.614Z",
+    "checkedAt": "2026-12-07T16:59:49.107Z",
     "name": "PAWEŁ PRACZ",
     "krs": null,
     "statusVat": "Czynny"
@@ -8093,5 +8104,11 @@
     "name": "DARIUSZ TOCZYŁOWSKI",
     "krs": null,
     "statusVat": "Czynny"
+  },
+  "8971973672": {
+    "checkedAt": "2026-12-07T16:59:42.679Z",
+    "name": null,
+    "krs": null,
+    "statusVat": null
   }
 }
