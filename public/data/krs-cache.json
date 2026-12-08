@@ -5016,7 +5016,7 @@
     "statusVat": "Czynny"
   },
   "5842812758": {
-    "checkedAt": "2026-11-08T12:07:28.979Z",
+    "checkedAt": "2026-12-08T16:44:52.641Z",
     "name": "KURYŁOWICZ PROJECT SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
     "krs": "0000946336",
     "statusVat": "Czynny",
@@ -5037,7 +5037,7 @@
         "funkcja": "wspólnik"
       }
     ],
-    "personsCheckedAt": "2026-11-08T12:07:52.302Z"
+    "personsCheckedAt": "2026-12-08T16:44:58.173Z"
   },
   "5851367424": {
     "checkedAt": "2026-11-08T12:07:29.479Z",
@@ -5069,7 +5069,7 @@
     "personsCheckedAt": "2026-11-08T12:07:52.775Z"
   },
   "5860005382": {
-    "checkedAt": "2026-11-08T12:07:29.982Z",
+    "checkedAt": "2026-12-08T16:44:53.196Z",
     "name": "SPORTPOLAND.COM SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
     "krs": "0000138055",
     "statusVat": "Czynny",
@@ -5090,7 +5090,7 @@
         "funkcja": "wspólnik"
       }
     ],
-    "personsCheckedAt": "2026-11-08T12:07:53.240Z"
+    "personsCheckedAt": "2026-12-08T16:44:58.670Z"
   },
   "5860221602": {
     "checkedAt": "2026-11-08T12:07:30.518Z",
@@ -5309,12 +5309,12 @@
     "personsCheckedAt": "2026-11-08T12:07:56.503Z"
   },
   "6572929289": {
-    "checkedAt": "2026-11-08T12:07:38.754Z",
+    "checkedAt": "2026-12-08T16:44:53.746Z",
     "name": "PROKODER STUDIO SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA",
     "krs": "0000672562",
     "statusVat": "Czynny",
     "persons": [],
-    "personsCheckedAt": "2026-11-08T12:07:56.974Z"
+    "personsCheckedAt": "2026-12-08T16:44:59.176Z"
   },
   "6652572837": {
     "checkedAt": "2026-11-08T12:07:39.257Z",
@@ -5401,21 +5401,21 @@
     "personsCheckedAt": "2026-11-08T12:07:57.911Z"
   },
   "6832082974": {
-    "checkedAt": "2026-11-08T12:07:43.263Z",
+    "checkedAt": "2026-12-08T16:44:54.299Z",
     "name": "CENTRUM DZIAŁAŃ PROFILAKTYCZNYCH GRZEGORZ KUCHARCZYK, DAWID DROŹDZIKOWSKI SPÓŁKA CYWILNA",
     "krs": null,
     "statusVat": "Czynny"
   },
   "6832101252": {
-    "checkedAt": "2026-11-08T12:07:43.764Z",
+    "checkedAt": "2026-12-08T16:44:54.850Z",
     "name": "TECHRAMPS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA",
     "krs": "0000741777",
     "statusVat": "Czynny",
     "persons": [],
-    "personsCheckedAt": "2026-11-08T12:07:58.375Z"
+    "personsCheckedAt": "2026-12-08T16:44:59.673Z"
   },
   "6842406102": {
-    "checkedAt": "2026-11-08T12:07:44.269Z",
+    "checkedAt": "2026-12-08T16:44:55.396Z",
     "name": "MARCIN WAJDA",
     "krs": null,
     "statusVat": "Czynny"
@@ -5456,7 +5456,7 @@
     "personsCheckedAt": "2026-11-08T12:07:58.840Z"
   },
   "7011057102": {
-    "checkedAt": "2026-11-08T12:07:45.835Z",
+    "checkedAt": "2026-12-08T16:44:55.946Z",
     "name": "DARDO SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
     "krs": "0000928924",
     "statusVat": "Czynny",
@@ -5472,10 +5472,10 @@
         "funkcja": "wspólnik"
       }
     ],
-    "personsCheckedAt": "2026-11-08T12:07:59.307Z"
+    "personsCheckedAt": "2026-12-08T16:45:00.172Z"
   },
   "7011276235": {
-    "checkedAt": "2026-11-08T12:07:46.346Z",
+    "checkedAt": "2026-12-08T16:44:56.500Z",
     "name": "FUNDACJA MENTALNIE RÓWNI",
     "krs": "0001192443",
     "statusVat": "Czynny",
@@ -5491,7 +5491,7 @@
         "funkcja": "CZŁONEK ZARZĄDU"
       }
     ],
-    "personsCheckedAt": "2026-11-08T12:07:59.772Z"
+    "personsCheckedAt": "2026-12-08T16:45:00.669Z"
   },
   "7121813674": {
     "checkedAt": "2026-11-08T12:07:46.846Z",
@@ -5535,7 +5535,7 @@
     "statusVat": null
   },
   "7162835520": {
-    "checkedAt": "2026-11-08T12:07:48.374Z",
+    "checkedAt": "2026-12-08T16:44:57.049Z",
     "name": "KAMILA KURANT",
     "krs": null,
     "statusVat": "Czynny"
@@ -8110,5 +8110,30 @@
     "name": null,
     "krs": null,
     "statusVat": null
+  },
+  "5431856240": {
+    "checkedAt": "2026-12-08T16:44:51.298Z",
+    "name": "DANIEL PROKOPIUK",
+    "krs": null,
+    "statusVat": "Czynny"
+  },
+  "7642674034": {
+    "checkedAt": "2026-12-08T16:44:51.995Z",
+    "name": "IMTECHNIKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+    "krs": "0000642644",
+    "statusVat": "Czynny",
+    "persons": [
+      {
+        "lastMasked": "I*********",
+        "firstMasked": "M*****",
+        "funkcja": "PREZES ZARZĄDU"
+      },
+      {
+        "lastMasked": "I*********",
+        "firstMasked": "M*****",
+        "funkcja": "wspólnik"
+      }
+    ],
+    "personsCheckedAt": "2026-12-08T16:45:01.166Z"
   }
 }

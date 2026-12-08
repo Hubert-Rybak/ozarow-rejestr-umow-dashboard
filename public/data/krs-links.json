@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07T16:59:51.708Z",
+  "checkedAt": "2026-12-08T16:45:01.168Z",
   "links": [
     {
       "nip": "1130122021",
@@ -5626,6 +5626,23 @@
           "lastMasked": "K********",
           "firstMasked": "M*****",
           "funkcja": "CZŁONEK ZARZĄDU"
+        }
+      ]
+    },
+    {
+      "nip": "7642674034",
+      "krs": "0000642644",
+      "name": "IMTECHNIKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+      "persons": [
+        {
+          "lastMasked": "I*********",
+          "firstMasked": "M*****",
+          "funkcja": "PREZES ZARZĄDU"
+        },
+        {
+          "lastMasked": "I*********",
+          "firstMasked": "M*****",
+          "funkcja": "wspólnik"
         }
       ]
     }
