@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T20:53:05.949Z",
+  "fetchedAt": "2026-12-11T21:59:38.662Z",
   "source": "https://rejestrumow.gov.pl/api-dp/v1/agreements/search",
   "detailSource": "https://rejestrumow.gov.pl/api-dp/v1/agreement",
   "filter": {
@@ -8,9 +8,9 @@
       "regon": "013271269"
     }
   },
-  "totalElements": 275,
-  "totalMatchingElements": 275,
-  "totalVisibleElements": 275,
+  "totalElements": 285,
+  "totalMatchingElements": 285,
+  "totalVisibleElements": 285,
   "detailsPending": 0,
   "agreements": [
     {
@@ -863,12 +863,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "30.10.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "11.12.2026",
       "wartoscPrzedmiotuUmowy": 32520.33,
       "przedmiotUmowy": "Odbudowa ogrodzeń",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/be2fa457-8c56-48f8-9ca4-c927c5c29e90",
-      "detailsFetchedAt": "2026-12-05T14:22:01.518Z",
+      "detailsFetchedAt": "2026-12-11T21:58:13.973Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -1258,7 +1258,7 @@
       "przedmiotUmowy": "Prace polegające na usunięciu zalegającej masy roślinnej na terenie Gminy Ożarów Mazowiecki.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/c82cb4b2-8bbb-4ff3-8a11-7131c709d0f4",
-      "detailsFetchedAt": "2026-11-27T14:05:12.536Z",
+      "detailsFetchedAt": "2026-12-11T21:59:34.321Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -1973,7 +1973,7 @@
       "przedmiotUmowy": "Montaż 5 szt. szyb w wiatach przystankowych",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/1c14e8a3-2321-4cf6-b9ef-2daa5ef240f6",
-      "detailsFetchedAt": "2026-11-27T14:04:59.974Z",
+      "detailsFetchedAt": "2026-12-11T21:59:31.422Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -2038,7 +2038,7 @@
       "przedmiotUmowy": "Uporządkowanie terenów rekreacyjnych Wolica, Józefów",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/0a0dfaec-42cd-43fa-898c-d173594cfe84",
-      "detailsFetchedAt": "2026-11-27T14:04:55.565Z",
+      "detailsFetchedAt": "2026-12-11T21:58:18.326Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -2103,7 +2103,7 @@
       "przedmiotUmowy": "Wykonanie prac konserwacyjnych na placach zabaw w gminie Ożarów Mazowiecki",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/6b2f10a2-aa22-43ec-9330-a248d0e127a1",
-      "detailsFetchedAt": "2026-11-27T14:04:52.490Z",
+      "detailsFetchedAt": "2026-12-11T21:58:17.603Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -3268,12 +3268,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "27.11.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "11.12.2026",
       "wartoscPrzedmiotuUmowy": 1032.43,
       "przedmiotUmowy": "Mikołajki.",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/c7acb652-5392-45f0-ae27-53d2f0a578d1",
-      "detailsFetchedAt": "2026-12-05T14:21:58.191Z",
+      "detailsFetchedAt": "2026-12-11T21:58:13.252Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -9100,7 +9100,7 @@
       "przedmiotUmowy": "Sprawowanie nadzoru inwestorskiego dla zadania pn. Wykonaniu projektu i rozbudowa Gminnego Punktu Selektywnego Zbierania Odpadów Komunalnych w Umiastowie, Gmina Ożarów Mazowiecki",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/8691d83a-748f-426a-95f4-f8cb280cecf2",
-      "detailsFetchedAt": "2026-11-27T14:04:48.551Z",
+      "detailsFetchedAt": "2026-12-11T21:58:16.132Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -9750,7 +9750,7 @@
       "przedmiotUmowy": "Modernizacja Skate Parku w Płochocinie",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/f7275691-c064-4875-a097-0a9f1b519343",
-      "detailsFetchedAt": "2026-11-27T14:04:49.220Z",
+      "detailsFetchedAt": "2026-12-11T21:58:16.870Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -9815,7 +9815,7 @@
       "przedmiotUmowy": "Realizacja zadania publicznego XL Międzynarodowy Katolicki Festiwal Filmów i Multimediów \"Niepokalana\"2026",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/68a2e083-8b46-4f1e-a9d3-a9a00ab35a16",
-      "detailsFetchedAt": "2026-11-27T14:05:00.642Z",
+      "detailsFetchedAt": "2026-12-11T21:59:32.146Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -10205,7 +10205,7 @@
       "przedmiotUmowy": "Sprzątanie pomieszczeń biurowych i sanitarnych w Urzędzie Miejskim w Ożarowie Mazowieckim, ul. Kolejowa 2 i ul. Poznańska 165",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/ac7e7568-1b03-41e6-a679-171832476f58",
-      "detailsFetchedAt": "2026-11-27T14:05:13.345Z",
+      "detailsFetchedAt": "2026-12-11T21:59:35.047Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -10746,7 +10746,7 @@
       "przedmiotUmowy": "Promocja Gminy Ożarów Mazowiecki podczas przygotowania i zawodów",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/72a39c36-8ec0-44b9-9b9c-2850aef6f196",
-      "detailsFetchedAt": "2026-11-27T14:05:23.857Z",
+      "detailsFetchedAt": "2026-12-11T21:59:38.656Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -11907,6 +11907,591 @@
       }
     },
     {
+      "idUmowy": "006a307b-b79d-4866-a2f0-39ed34bbf496",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "11.12.2026",
+      "dataZakonczeniaUmowy": null,
+      "wartoscPrzedmiotuUmowy": 27441,
+      "przedmiotUmowy": "Montaż dekoracji na terenie Gminy.",
+      "statusUmowy": "Aktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/006a307b-b79d-4866-a2f0-39ed34bbf496",
+      "detailsFetchedAt": "2026-12-11T21:58:02.204Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Przedsiębiorca",
+          "nazwa": "MULTIDEKOR SPÓŁKA AKCYJNA",
+          "nip": "5342487835",
+          "regon": "140864798",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": "ul. Stanisława Noakowskiego",
+            "numerNieruchomosci": "4",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "pruszkowski",
+            "gminaMiastoDzielnica": "Piastów",
+            "miejscowosc": "Piastów",
+            "kodPocztowy": "05-820"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "WIR.7014.520.2026.RF",
+        "okres": "15 dni",
+        "dataPublikacji": "11.12.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
+      "idUmowy": "3a70e771-059c-41c8-a957-31a95768b850",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "11.12.2026",
+      "dataZakonczeniaUmowy": null,
+      "wartoscPrzedmiotuUmowy": 9213.82,
+      "przedmiotUmowy": "Pielęgnacja drzew w Piotrkówek Mały + Strzykuły.",
+      "statusUmowy": "Aktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/3a70e771-059c-41c8-a957-31a95768b850",
+      "detailsFetchedAt": "2026-12-11T21:58:05.235Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Przedsiębiorca",
+          "nazwa": "ADB.INVEST SPÓŁKA Z  OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+          "nip": "1182333468",
+          "regon": "545300496",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": "ul. Wygodna",
+            "numerNieruchomosci": "52",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Kaputy",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "WIR.7014.516.2026.RF",
+        "okres": "15 dni",
+        "dataPublikacji": "11.12.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
+      "idUmowy": "5a045aec-cd36-4233-9f37-80aa06702544",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "11.12.2026",
+      "dataZakonczeniaUmowy": null,
+      "wartoscPrzedmiotuUmowy": 2439.02,
+      "przedmiotUmowy": "Pielęgnacja trawy.",
+      "statusUmowy": "Aktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/5a045aec-cd36-4233-9f37-80aa06702544",
+      "detailsFetchedAt": "2026-12-11T21:58:05.955Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Przedsiębiorca",
+          "nazwa": "ADB.INVEST SPÓŁKA Z  OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+          "nip": "1182333468",
+          "regon": "545300496",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": "ul. Wygodna",
+            "numerNieruchomosci": "52",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Kaputy",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "WIR.7014.518.2026.RF",
+        "okres": "15 dni",
+        "dataPublikacji": "11.12.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
+      "idUmowy": "5ad36d6b-b43d-490a-a7e5-01dff65d1fe3",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "11.12.2026",
+      "dataZakonczeniaUmowy": null,
+      "wartoscPrzedmiotuUmowy": 2032.52,
+      "przedmiotUmowy": "Projekt koncepcyjny.",
+      "statusUmowy": "Aktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/5ad36d6b-b43d-490a-a7e5-01dff65d1fe3",
+      "detailsFetchedAt": "2026-12-11T21:58:06.679Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Przedsiębiorca",
+          "nazwa": "OD ZIELENI ARCHITEKT KRAJOBRAZU KATARZYNA BOŻKIEWICZ",
+          "nip": "8371484278",
+          "regon": "525955304",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": "ul. Nalewki",
+            "numerNieruchomosci": "5",
+            "numerLokalu": "71",
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "Warszawa",
+            "gminaMiastoDzielnica": "Śródmieście",
+            "miejscowosc": "Warszawa",
+            "kodPocztowy": "00-187"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "WIR.7014.532.2026.RF",
+        "okres": "21 dni",
+        "dataPublikacji": "11.12.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
+      "idUmowy": "65ef6ea6-6d42-47df-8ce2-e2931a0623ae",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "11.12.2026",
+      "dataZakonczeniaUmowy": null,
+      "wartoscPrzedmiotuUmowy": 1626,
+      "przedmiotUmowy": "Konserwacja.",
+      "statusUmowy": "Aktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/65ef6ea6-6d42-47df-8ce2-e2931a0623ae",
+      "detailsFetchedAt": "2026-12-11T21:58:07.398Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Przedsiębiorca",
+          "nazwa": "ADB.INVEST SPÓŁKA Z  OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+          "nip": "1182333468",
+          "regon": "545300496",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": "ul. Wygodna",
+            "numerNieruchomosci": "52",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Kaputy",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "WIR.7014.517.2026.RF",
+        "okres": "8 dni",
+        "dataPublikacji": "11.12.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
+      "idUmowy": "85f9e370-796e-46ae-acff-f147c6c155ff",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "11.12.2026",
+      "dataZakonczeniaUmowy": null,
+      "wartoscPrzedmiotuUmowy": 7317.06,
+      "przedmiotUmowy": "Dekoracje dla sołectwa Macierzysz.",
+      "statusUmowy": "Aktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/85f9e370-796e-46ae-acff-f147c6c155ff",
+      "detailsFetchedAt": "2026-12-11T21:58:08.126Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Przedsiębiorca",
+          "nazwa": "MULTIDEKOR SPÓŁKA AKCYJNA",
+          "nip": "5342487835",
+          "regon": "140864798",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": "ul. Stanisława Noakowskiego",
+            "numerNieruchomosci": "4",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "pruszkowski",
+            "gminaMiastoDzielnica": "Piastów",
+            "miejscowosc": "Piastów",
+            "kodPocztowy": "05-820"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "WIR.7014.533.2026.RF",
+        "okres": "21 dni",
+        "dataPublikacji": "11.12.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
+      "idUmowy": "9b60bb5c-212a-45dd-b713-2fabdab03274",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "11.12.2026",
+      "dataZakonczeniaUmowy": null,
+      "wartoscPrzedmiotuUmowy": 11139,
+      "przedmiotUmowy": "Przebudowa złacza kablowego.",
+      "statusUmowy": "Aktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/9b60bb5c-212a-45dd-b713-2fabdab03274",
+      "detailsFetchedAt": "2026-12-11T21:58:08.849Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Przedsiębiorca",
+          "nazwa": "Artur Gałązka ELBRO ARTUR GAŁĄZKA",
+          "nip": "5342362973",
+          "regon": "141987161",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": "ul. Orla",
+            "numerNieruchomosci": "1A",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "pruszkowski",
+            "gminaMiastoDzielnica": "Brwinów",
+            "miejscowosc": "Brwinów",
+            "kodPocztowy": "05-840"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "WIR.7014.528.2026.RF",
+        "okres": "15 dni",
+        "dataPublikacji": "11.12.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
+      "idUmowy": "bf50df36-5201-4cc8-aed1-34aa5daa6766",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "11.12.2026",
+      "dataZakonczeniaUmowy": null,
+      "wartoscPrzedmiotuUmowy": 12195,
+      "przedmiotUmowy": "Przebudowa złącza kablowego na terenie działki 20/6.",
+      "statusUmowy": "Aktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/bf50df36-5201-4cc8-aed1-34aa5daa6766",
+      "detailsFetchedAt": "2026-12-11T21:58:10.317Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Przedsiębiorca",
+          "nazwa": "Artur Gałązka ELBRO ARTUR GAŁĄZKA",
+          "nip": "5342362973",
+          "regon": "141987161",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": "ul. Orla",
+            "numerNieruchomosci": "1A",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "pruszkowski",
+            "gminaMiastoDzielnica": "Brwinów",
+            "miejscowosc": "Brwinów",
+            "kodPocztowy": "05-840"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "WIR.7014.529.2026.RF",
+        "okres": "15 dni",
+        "dataPublikacji": "11.12.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
+      "idUmowy": "ff80ccca-3cfc-4c56-8e3d-a924876bd3fd",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "11.12.2026",
+      "dataZakonczeniaUmowy": null,
+      "wartoscPrzedmiotuUmowy": 16585.41,
+      "przedmiotUmowy": "Montaż i demontaż dekoracji.",
+      "statusUmowy": "Aktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/ff80ccca-3cfc-4c56-8e3d-a924876bd3fd",
+      "detailsFetchedAt": "2026-12-11T21:58:11.070Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Przedsiębiorca",
+          "nazwa": "\"BUDWEX\" WASILEWSKI MIECZYSŁAW",
+          "nip": "1180959927",
+          "regon": "012662619",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": "ul. 3 Maja",
+            "numerNieruchomosci": "89",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Izabelin",
+            "miejscowosc": "Truskaw",
+            "kodPocztowy": "05-080"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "WIR.7014.527.2026.RF",
+        "okres": "21 dni",
+        "dataPublikacji": "11.12.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
       "idUmowy": "7423efe7-76a5-4679-a8e8-017acc60d029",
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
@@ -12496,12 +13081,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "09.11.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "11.12.2026",
       "wartoscPrzedmiotuUmowy": 15010.16,
       "przedmiotUmowy": "Rozbiórka i odbudowa ogrodzenia",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/0a6a553a-a830-4ed8-a47e-dfb48aad21c8",
-      "detailsFetchedAt": "2026-11-27T14:04:59.302Z",
+      "detailsFetchedAt": "2026-12-11T21:58:11.790Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -13258,7 +13843,7 @@
       "przedmiotUmowy": "Promocja Gminy Ożarów Mazowiecki podczas turnieju tańcz Polish Dance Festival",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/f41f8747-7677-4687-b591-ed71dd6d2057",
-      "detailsFetchedAt": "2026-11-27T14:05:01.589Z",
+      "detailsFetchedAt": "2026-12-11T21:59:32.880Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -13648,7 +14233,7 @@
       "przedmiotUmowy": "Wykonanie kosztorysu robót odtworzeniowych - budynek Fabryczna 7 w Józefowie",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/e48ed70c-3412-4e9c-ab8a-3257d7afe894",
-      "detailsFetchedAt": "2026-11-27T14:05:23.187Z",
+      "detailsFetchedAt": "2026-12-11T21:59:37.930Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -15120,7 +15705,7 @@
       "przedmiotUmowy": "Promocja Gminy Ożarów Mazowiecki podczas przygotowań i startu w Spartathlon Ultra Race w dniach 26-27.09.2026r. w Grecji",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/2221e1c4-9efd-49c3-8246-ddc42b0436c5",
-      "detailsFetchedAt": "2026-11-27T14:05:14.072Z",
+      "detailsFetchedAt": "2026-12-11T21:59:35.767Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -15185,7 +15770,7 @@
       "przedmiotUmowy": "Promowanie kultury i tradycji kulinarnych przez Koło Gospodyń Wiejskich Galimatjas",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/4b7d51c1-9707-4c36-93c0-fdb929aee3c1",
-      "detailsFetchedAt": "2026-11-27T14:05:14.822Z",
+      "detailsFetchedAt": "2026-12-11T21:59:36.489Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -15250,7 +15835,7 @@
       "przedmiotUmowy": "Ożarowscy seniorzy poznają atrakcje polskiego wybrzeża",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/b95d1d51-4626-4cc4-89c1-7e77af4e46d7",
-      "detailsFetchedAt": "2026-11-27T14:05:22.497Z",
+      "detailsFetchedAt": "2026-12-11T21:59:37.214Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -15301,6 +15886,71 @@
         "numerUmowy": "WSS/526/28/2026",
         "okres": "19 dni",
         "dataPublikacji": "20.08.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
+      "idUmowy": "a0a9f2bc-6204-4849-ad11-0f7d20ed3768",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "04.12.2026",
+      "dataZakonczeniaUmowy": null,
+      "wartoscPrzedmiotuUmowy": 7100,
+      "przedmiotUmowy": "Mikołajki dla mieszkańców Bronisze.",
+      "statusUmowy": "Aktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/a0a9f2bc-6204-4849-ad11-0f7d20ed3768",
+      "detailsFetchedAt": "2026-12-11T21:58:09.591Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Przedsiębiorca",
+          "nazwa": "WODZIREJ EVENT SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+          "nip": "5272867477",
+          "regon": "381542881",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": "ul. Grzybowska",
+            "numerNieruchomosci": "39",
+            "numerLokalu": "812",
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "Warszawa",
+            "gminaMiastoDzielnica": "Wola",
+            "miejscowosc": "Warszawa",
+            "kodPocztowy": "00-855"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "WIR.7014.519.2026.RF",
+        "okres": "11 dni",
+        "dataPublikacji": "11.12.2026",
         "dataModyfikacji": null,
         "finansowanaZeSrodkow": false
       }
@@ -15445,7 +16095,7 @@
       "przedmiotUmowy": "Uszczelnienie dachu szkoły.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/661a812f-5000-41ce-a02c-80f7f3909515",
-      "detailsFetchedAt": "2026-11-27T14:05:04.743Z",
+      "detailsFetchedAt": "2026-12-11T21:59:33.599Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -17260,12 +17910,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "02.09.2026",
-      "dataZakonczeniaUmowy": null,
-      "wartoscPrzedmiotuUmowy": 4000,
+      "dataZakonczeniaUmowy": "11.12.2026",
+      "wartoscPrzedmiotuUmowy": 3252.03,
       "przedmiotUmowy": "Dostawa i montaż 4 szt. ławek na ul. Kasztanowa w Józefowie.",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/1d7e23e8-13c1-4ce1-9b04-893ed3c06c72",
-      "detailsFetchedAt": "2026-12-06T14:27:26.440Z",
+      "detailsFetchedAt": "2026-12-11T21:58:14.692Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -17330,7 +17980,7 @@
       "przedmiotUmowy": "Utwardzenie terenu pod Oktagon w Kręczkach Zakres prac: - prace przygotowawcze - roboty ziemne - warstwy konstrukcyjne - warstwa wykończeniowa - odwodnienie",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/72be0c18-adbb-4e05-8a41-b2ba3244f602",
-      "detailsFetchedAt": "2026-11-27T14:04:56.233Z",
+      "detailsFetchedAt": "2026-12-11T21:58:19.061Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -17650,12 +18300,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "01.12.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "11.12.2026",
       "wartoscPrzedmiotuUmowy": 2600,
       "przedmiotUmowy": "opracowanie dokumentacji dla \"Budowa kanalizacji sanitarnej w Jawczycach\"",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/1e6258f6-046f-46ed-9676-4a1038f5f87d",
-      "detailsFetchedAt": "2026-12-04T05:57:16.927Z",
+      "detailsFetchedAt": "2026-12-11T21:58:12.514Z",
       "contractors": [
         {
           "kraj": "Polska",
