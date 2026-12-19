@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T11:20:05.836Z",
+  "fetchedAt": "2026-12-19T10:46:27.925Z",
   "source": "https://rejestrumow.gov.pl/api-dp/v1/agreements/search",
   "detailSource": "https://rejestrumow.gov.pl/api-dp/v1/agreement",
   "filter": {
@@ -8,9 +8,9 @@
       "regon": "013271269"
     }
   },
-  "totalElements": 303,
-  "totalMatchingElements": 303,
-  "totalVisibleElements": 303,
+  "totalElements": 307,
+  "totalMatchingElements": 307,
+  "totalVisibleElements": 307,
   "detailsPending": 0,
   "agreements": [
     {
@@ -1513,12 +1513,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "29.10.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "18.12.2026",
       "wartoscPrzedmiotuUmowy": 19080,
       "przedmiotUmowy": "FS Jawczyce - Zagospodarowanie terenu rekreacyjnego we wsi Jawczyce",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/58302827-cad8-423d-9e01-7f67c3b0e6b5",
-      "detailsFetchedAt": "2026-12-18T11:19:59.916Z",
+      "detailsFetchedAt": "2026-12-19T10:46:27.918Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -7921,6 +7921,71 @@
       }
     },
     {
+      "idUmowy": "4a6bfab0-f27e-4f4d-94a6-e6e0c3f43d95",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "20.11.2026",
+      "dataZakonczeniaUmowy": null,
+      "wartoscPrzedmiotuUmowy": 0,
+      "przedmiotUmowy": "Przeprowadzenie czterech warsztatów filmowo-społecznych w ramach projektu \"Film jako okno na życie. Warsztaty filmowo-społeczne o męskości i męskich sprawach, nie tylko dla mężczyzn\" w dniach 20.11.2026, 10.12.2026, 13.12.2026 i 19.12.2026.",
+      "statusUmowy": "Aktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/4a6bfab0-f27e-4f4d-94a6-e6e0c3f43d95",
+      "detailsFetchedAt": "2026-12-19T10:46:21.418Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Osoba fizyczna",
+          "nazwa": null,
+          "nip": null,
+          "regon": null,
+          "imie": "Rafał",
+          "nazwisko": "Pawłowski",
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": null,
+            "numerNieruchomosci": null,
+            "numerLokalu": null,
+            "wojewodztwo": null,
+            "powiat": null,
+            "gminaMiastoDzielnica": null,
+            "miejscowosc": null,
+            "kodPocztowy": null
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "WSS/36a/2026",
+        "okres": "1 miesiąc",
+        "dataPublikacji": "18.12.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
       "idUmowy": "0d3c85e4-51c0-407f-91eb-4f14d7fd612e",
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
@@ -8831,6 +8896,136 @@
       }
     },
     {
+      "idUmowy": "1b423aac-0f90-4022-a4ea-b426ebdf0809",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "18.12.2026",
+      "dataZakonczeniaUmowy": null,
+      "wartoscPrzedmiotuUmowy": 24031.22,
+      "przedmiotUmowy": "Doposażenie sal dydaktycznych w Przedszkolu.",
+      "statusUmowy": "Aktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/1b423aac-0f90-4022-a4ea-b426ebdf0809",
+      "detailsFetchedAt": "2026-12-19T10:46:20.760Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Przedsiębiorca",
+          "nazwa": "MOJE BAMBINO SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+          "nip": "7251933448",
+          "regon": "100283710",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": "ul. Graniczna",
+            "numerNieruchomosci": "46",
+            "numerLokalu": null,
+            "wojewodztwo": "ŁÓDZKIE",
+            "powiat": "Łódź",
+            "gminaMiastoDzielnica": "Łódź-Górna",
+            "miejscowosc": "Łódź",
+            "kodPocztowy": "93-428"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "WIiR.7014.548.2026.RK",
+        "okres": "6 dni",
+        "dataPublikacji": "18.12.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
+      "idUmowy": "9823e787-36da-4a5d-a1a1-71ece914f9da",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "18.12.2026",
+      "dataZakonczeniaUmowy": null,
+      "wartoscPrzedmiotuUmowy": 23122.66,
+      "przedmiotUmowy": "Doposażenie sal dydaktycznych w Przedszkolu.",
+      "statusUmowy": "Aktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/9823e787-36da-4a5d-a1a1-71ece914f9da",
+      "detailsFetchedAt": "2026-12-19T10:46:22.106Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Przedsiębiorca",
+          "nazwa": "MOJE BAMBINO SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+          "nip": "7251933448",
+          "regon": "100283710",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": "ul. Graniczna",
+            "numerNieruchomosci": "46",
+            "numerLokalu": null,
+            "wojewodztwo": "ŁÓDZKIE",
+            "powiat": "Łódź",
+            "gminaMiastoDzielnica": "Łódź-Górna",
+            "miejscowosc": "Łódź",
+            "kodPocztowy": "93-428"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "WIiR.7014.549.2026.RK",
+        "okres": "6 dni",
+        "dataPublikacji": "18.12.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
       "idUmowy": "b0ea0cb2-2ea4-4312-87d6-2a8c486916d0",
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
@@ -9541,6 +9736,71 @@
         "numerUmowy": "WGP.272.55.2026",
         "okres": "4 dni",
         "dataPublikacji": "02.09.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
+      "idUmowy": "9c65e843-151b-46c6-87f6-cfbfdff3d05b",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "17.12.2026",
+      "dataZakonczeniaUmowy": null,
+      "wartoscPrzedmiotuUmowy": 3500,
+      "przedmiotUmowy": "Demontaż i montaż szafki gazowej w Przychodni GZPZLO w Ożarowie Mazowieckim przy ulicy Konopnicka 9.",
+      "statusUmowy": "Aktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/9c65e843-151b-46c6-87f6-cfbfdff3d05b",
+      "detailsFetchedAt": "2026-12-19T10:46:22.748Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Przedsiębiorca",
+          "nazwa": "Usługi Instalacyjno-Serwisowe Jakub Lubański",
+          "nip": "1181025977",
+          "regon": "523322380",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": "ul. Jagodowa",
+            "numerNieruchomosci": "29a",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Łomianki",
+            "miejscowosc": "Sadowa",
+            "kodPocztowy": "05-092"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "WIiR.7014.544.2026.PW",
+        "okres": "15 dni",
+        "dataPublikacji": "18.12.2026",
         "dataModyfikacji": null,
         "finansowanaZeSrodkow": false
       }
@@ -12496,12 +12756,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "11.12.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "18.12.2026",
       "wartoscPrzedmiotuUmowy": 27441,
       "przedmiotUmowy": "Montaż dekoracji na terenie Gminy.",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/006a307b-b79d-4866-a2f0-39ed34bbf496",
-      "detailsFetchedAt": "2026-12-11T21:58:02.204Z",
+      "detailsFetchedAt": "2026-12-19T10:46:24.671Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -12756,12 +13016,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "11.12.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "18.12.2026",
       "wartoscPrzedmiotuUmowy": 1626,
       "przedmiotUmowy": "Konserwacja.",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/65ef6ea6-6d42-47df-8ce2-e2931a0623ae",
-      "detailsFetchedAt": "2026-12-11T21:58:07.398Z",
+      "detailsFetchedAt": "2026-12-19T10:46:25.313Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -12886,12 +13146,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "11.12.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "18.12.2026",
       "wartoscPrzedmiotuUmowy": 11139,
       "przedmiotUmowy": "Przebudowa złacza kablowego.",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/9b60bb5c-212a-45dd-b713-2fabdab03274",
-      "detailsFetchedAt": "2026-12-11T21:58:08.849Z",
+      "detailsFetchedAt": "2026-12-19T10:46:25.951Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -12951,12 +13211,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "11.12.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "18.12.2026",
       "wartoscPrzedmiotuUmowy": 12195,
       "przedmiotUmowy": "Przebudowa złącza kablowego na terenie działki 20/6.",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/bf50df36-5201-4cc8-aed1-34aa5daa6766",
-      "detailsFetchedAt": "2026-12-11T21:58:10.317Z",
+      "detailsFetchedAt": "2026-12-19T10:46:26.589Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -13016,12 +13276,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "11.12.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "18.12.2026",
       "wartoscPrzedmiotuUmowy": 16585.41,
       "przedmiotUmowy": "Montaż i demontaż dekoracji.",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/ff80ccca-3cfc-4c56-8e3d-a924876bd3fd",
-      "detailsFetchedAt": "2026-12-11T21:58:11.070Z",
+      "detailsFetchedAt": "2026-12-19T10:46:27.276Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -14358,12 +14618,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "07.12.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "18.12.2026",
       "wartoscPrzedmiotuUmowy": 1626.02,
       "przedmiotUmowy": "Konserwacja placu zabaw.",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/00bef0d8-8a2b-4a87-856a-44079c1bb0e7",
-      "detailsFetchedAt": "2026-12-10T20:52:57.336Z",
+      "detailsFetchedAt": "2026-12-19T10:46:23.388Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -14423,12 +14683,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "07.12.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "18.12.2026",
       "wartoscPrzedmiotuUmowy": 9213.82,
       "przedmiotUmowy": "Pielęgnacja drzew oraz krzewów.",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/770d4596-6693-4983-82fb-5c5478ea2eff",
-      "detailsFetchedAt": "2026-12-10T20:52:58.603Z",
+      "detailsFetchedAt": "2026-12-19T10:46:24.033Z",
       "contractors": [
         {
           "kraj": "Polska",
