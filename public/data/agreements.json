@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T10:46:27.925Z",
+  "fetchedAt": "2026-12-20T10:55:50.419Z",
   "source": "https://rejestrumow.gov.pl/api-dp/v1/agreements/search",
   "detailSource": "https://rejestrumow.gov.pl/api-dp/v1/agreement",
   "filter": {
@@ -153,7 +153,7 @@
       "przedmiotUmowy": "Wymiana parapetu szt. 1 w sali w Przedszkolu przy ulicy Tęczowej 3 w Ożarowie Mazowieckim.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/4ef6e03d-0921-4c83-86a9-2b651f583dbd",
-      "detailsFetchedAt": "2026-12-05T14:31:18.230Z",
+      "detailsFetchedAt": "2026-12-20T10:53:10.766Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -283,7 +283,7 @@
       "przedmiotUmowy": "Remont schodów zachodnich w Szkole Podstawowej w Płochocinie przy ul. Lipowej 3 z wykończeniem z płytek gresowych o klasie antypoślizgowości R9 lub R10.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/b3249201-4365-415a-b5ab-d0e89935b4d9",
-      "detailsFetchedAt": "2026-12-05T14:33:05.599Z",
+      "detailsFetchedAt": "2026-12-20T10:55:48.506Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -998,7 +998,7 @@
       "przedmiotUmowy": "Wykonanie dokumentacji techniczno-projektowej przy SP Ołtarzew.",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/b53b74e0-e995-4ce7-b392-c5f38abb7327",
-      "detailsFetchedAt": "2026-12-05T14:24:41.189Z",
+      "detailsFetchedAt": "2026-12-20T10:51:35.880Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -1063,7 +1063,7 @@
       "przedmiotUmowy": "Budowa Centrum Opiekuńczo-Mieszkalnego Gminy Ożarów Mazowiecki w Józefowie",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/f2fc0047-798e-407f-bf08-7f14147f4182",
-      "detailsFetchedAt": "2026-12-05T14:24:42.518Z",
+      "detailsFetchedAt": "2026-12-20T10:51:37.143Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -1128,7 +1128,7 @@
       "przedmiotUmowy": "Przeniesienie na wysięgnik wyświetlacza prędkości na ul. Poniatowskiego.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/30048ac5-a7be-4c75-9cb1-bb7ccdc6968b",
-      "detailsFetchedAt": "2026-12-05T14:24:50.296Z",
+      "detailsFetchedAt": "2026-12-20T10:51:40.305Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -1193,7 +1193,7 @@
       "przedmiotUmowy": "Sporządzenie projektu wizualizacji oraz wykonanie strefy ciszy w Szkole Podstawowej nr 1 w Ożarowie Mazowieckim",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/55f81a96-507a-4360-a903-7dfa5d6385a6",
-      "detailsFetchedAt": "2026-12-05T14:31:23.410Z",
+      "detailsFetchedAt": "2026-12-20T10:54:23.324Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -1323,7 +1323,7 @@
       "przedmiotUmowy": "Świadczenie usług pełnienia funkcji inspektora nadzoru inwestorskiego zgodnie z ustawą z dnia 7 lipca 1994 r. Prawo Budowlane (Dz. U. z 2026 r. poz. 524 ze zm.), obowiązującymi standardami oraz zasadami sztuki budowlanej dla nadzoru nad realizacją robót budowlanych obejmujących realizację zadania pod nazwą „Wykonanie projektu oraz rozbudowa drogi krajowej nr 92 na terenie Gminy Ożarów Mazowiecki”.",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/e46779c2-c22a-4158-ab9b-6d7a6b828ac0",
-      "detailsFetchedAt": "2026-12-05T14:22:04.546Z",
+      "detailsFetchedAt": "2026-12-20T10:50:17.818Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -1713,7 +1713,7 @@
       "przedmiotUmowy": "Dobudowa oświetlenia ulicznego w m. Ożarów Mazowiecki na ul. Radziwiłów",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/1050d9e8-a554-4e4d-98d3-08c5eaf1d519",
-      "detailsFetchedAt": "2026-12-05T14:24:49.632Z",
+      "detailsFetchedAt": "2026-12-20T10:51:39.675Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -1778,7 +1778,7 @@
       "przedmiotUmowy": "Dobudowa oświetlenia ulicznego ul. Kusocińskiego",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/52a0eddd-e99d-4517-8447-ec7da73124f4",
-      "detailsFetchedAt": "2026-12-05T14:27:15.342Z",
+      "detailsFetchedAt": "2026-12-20T10:51:42.834Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -1843,7 +1843,7 @@
       "przedmiotUmowy": "Wykonanie badań geotechnicznych wraz z opracowaniem dokumentacji w celu oceny warunków gruntowo-wodnych na potrzeby projektu inwestycji zlokalizowanej na dz. ew. 100/4 obręb 0001 Ożarów Mazowiecki, przy ulicy Parkowej, gm. Ożarów Mazowiecki.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/ffd17a59-b2a4-45a7-adc3-452c8dc9c48b",
-      "detailsFetchedAt": "2026-12-05T14:34:27.415Z",
+      "detailsFetchedAt": "2026-12-20T10:55:50.409Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -2428,7 +2428,7 @@
       "przedmiotUmowy": "Koordynowanie prac związanych z monitoringiem miejskim",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/de58d55a-b22b-41e7-a32a-6377aad7acfe",
-      "detailsFetchedAt": "2026-12-05T14:22:16.316Z",
+      "detailsFetchedAt": "2026-12-20T10:50:20.370Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -2493,7 +2493,7 @@
       "przedmiotUmowy": "Usługa polegająca na wynajmie oprogramowania w tym panelu administracyjnego do zarządzania harmonogramami oraz aplikacji mobilnej \"Kiedy Śmieci\".",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/eb1dc567-57b1-4aa3-95f7-57843689665b",
-      "detailsFetchedAt": "2026-12-05T14:22:19.296Z",
+      "detailsFetchedAt": "2026-12-20T10:50:21.021Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -2558,7 +2558,7 @@
       "przedmiotUmowy": "udostępnienie systemu eSesja , eSesja .tv i usługi tworzenia napisów.",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/9b1c3f14-f8cd-4f11-9acb-fc25c07daf0c",
-      "detailsFetchedAt": "2026-12-05T14:24:32.349Z",
+      "detailsFetchedAt": "2026-12-20T10:50:23.565Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -2623,7 +2623,7 @@
       "przedmiotUmowy": "Organizacja imprezy plenerowej w ramach Budżetu Obywatelskiego-Eko Parkowa- wspólnie dla natury i sąsiedztwa.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/3982d97e-ea8e-4f4f-8ad4-459b300439d5",
-      "detailsFetchedAt": "2026-12-05T14:24:37.343Z",
+      "detailsFetchedAt": "2026-12-20T10:50:26.131Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -2688,7 +2688,7 @@
       "przedmiotUmowy": "Zakup ławki ogrodowej Primario 1, 150 cm oraz kosza Anty Szop.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/54594f53-282a-4857-af17-a8e395d74354",
-      "detailsFetchedAt": "2026-12-05T14:24:40.525Z",
+      "detailsFetchedAt": "2026-12-20T10:50:26.888Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -2753,7 +2753,7 @@
       "przedmiotUmowy": "Dostawa siatek na bramki.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/8d98459d-4549-47b9-9481-0b0086dd7a2b",
-      "detailsFetchedAt": "2026-12-05T14:27:16.671Z",
+      "detailsFetchedAt": "2026-12-20T10:51:44.097Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -3510,7 +3510,7 @@
       "przedmiotUmowy": "Wykonanie utwardzenia części działki ew. nr 381/2 obręb Płochocin",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/ad59cdbe-8902-414c-b79a-c550b905f899",
-      "detailsFetchedAt": "2026-12-05T14:27:27.603Z",
+      "detailsFetchedAt": "2026-12-20T10:51:47.260Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -3640,7 +3640,7 @@
       "przedmiotUmowy": "Kosze na odpady.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/4d515f1d-9e7f-4b80-bcd4-51dfd6581fe0",
-      "detailsFetchedAt": "2026-12-05T14:31:34.289Z",
+      "detailsFetchedAt": "2026-12-20T10:54:28.688Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -3705,7 +3705,7 @@
       "przedmiotUmowy": "Integracja mieszkańców wsi Płochocin.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/61336fc4-c21d-414d-bc3a-b6b783975875",
-      "detailsFetchedAt": "2026-12-05T14:31:35.611Z",
+      "detailsFetchedAt": "2026-12-20T10:54:29.948Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -3770,7 +3770,7 @@
       "przedmiotUmowy": "Zakup i montaż kamer we wsi Macierzysz w ramach FS Macierzysz + MIAS.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/e20f7f73-2726-45d7-b3ac-10eee7705004",
-      "detailsFetchedAt": "2026-12-05T14:32:51.675Z",
+      "detailsFetchedAt": "2026-12-20T10:54:34.368Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -3835,7 +3835,7 @@
       "przedmiotUmowy": "Integracja mieszkańców wsi Gołaszew.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/b949be66-3039-4373-81e2-dec7d2d074b3",
-      "detailsFetchedAt": "2026-12-05T14:32:56.282Z",
+      "detailsFetchedAt": "2026-12-20T10:55:43.991Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -3965,7 +3965,7 @@
       "przedmiotUmowy": "Oświetlenie uliczne na ul. Rubinowej w Ożarowie Mazowieckim.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/69a52261-9748-4008-b42a-131ad2d6454a",
-      "detailsFetchedAt": "2026-12-05T14:32:54.303Z",
+      "detailsFetchedAt": "2026-12-20T10:54:36.899Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -4225,7 +4225,7 @@
       "przedmiotUmowy": "Wykonanie czyszczenia odcinka kanału deszczowego DN315 o długości około 110 mb w Kręczkach",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/72bd8e60-3b22-44ba-9ca7-a53821c5c26f",
-      "detailsFetchedAt": "2026-12-05T14:27:18.670Z",
+      "detailsFetchedAt": "2026-12-20T10:51:45.996Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -4290,7 +4290,7 @@
       "przedmiotUmowy": "Wymiana słupa ul. Świerkowa.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/14d30a1f-838b-48e4-af1b-254f2f786e62",
-      "detailsFetchedAt": "2026-12-05T14:31:33.626Z",
+      "detailsFetchedAt": "2026-12-20T10:54:25.857Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -4355,7 +4355,7 @@
       "przedmiotUmowy": "Namioty 3 szt. dla wsi Pilaszków.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/4f7100e1-83f4-4371-964d-8037f0442253",
-      "detailsFetchedAt": "2026-12-05T14:31:34.949Z",
+      "detailsFetchedAt": "2026-12-20T10:54:29.318Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -4420,7 +4420,7 @@
       "przedmiotUmowy": "Integracja mieszkańców wsi Pilaszków.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/8929354c-01cb-46eb-84e5-dd79bd1a78f5",
-      "detailsFetchedAt": "2026-12-05T14:31:36.932Z",
+      "detailsFetchedAt": "2026-12-20T10:54:31.211Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -4485,7 +4485,7 @@
       "przedmiotUmowy": "Zakup namiotu na piknik mieszkańców dla wsi Duchnice",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/a3f1bff6-8547-489d-939d-7118fa1f0144",
-      "detailsFetchedAt": "2026-12-05T14:31:37.592Z",
+      "detailsFetchedAt": "2026-12-20T10:54:31.841Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -4550,7 +4550,7 @@
       "przedmiotUmowy": "Prace elektryczne.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/b7d6451a-73d1-47d2-b872-64e8a11a0ae3",
-      "detailsFetchedAt": "2026-12-05T14:31:38.913Z",
+      "detailsFetchedAt": "2026-12-20T10:54:33.104Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -4615,7 +4615,7 @@
       "przedmiotUmowy": "Animacje dla mieszkańców wsi Konotopa.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/65cfbe29-edd4-49a9-86e4-92716b32aa0b",
-      "detailsFetchedAt": "2026-12-05T14:32:53.648Z",
+      "detailsFetchedAt": "2026-12-20T10:54:36.261Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -4745,7 +4745,7 @@
       "przedmiotUmowy": "Integracja mieszkańców wsi Duchnice.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/ebac588c-fc43-47f4-860c-a4c2b2cd8927",
-      "detailsFetchedAt": "2026-12-05T14:32:59.326Z",
+      "detailsFetchedAt": "2026-12-20T10:55:44.623Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -4875,7 +4875,7 @@
       "przedmiotUmowy": "FS Gołaszew - Wydarzenie kulturalne mieszkańców wsi Gołaszew.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/745da761-ecca-4617-baf4-da35d8a3bc5d",
-      "detailsFetchedAt": "2026-12-05T14:24:31.013Z",
+      "detailsFetchedAt": "2026-12-20T10:50:22.300Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -4940,7 +4940,7 @@
       "przedmiotUmowy": "„Malowanie pomieszczenia kuchni, korytarza oraz montaż okapu w kuchni w budynku Szkoły Podstawowej Nr 1 przy ul. Szkolna 2 w Ożarowie Mazowieckim.”",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/2b7e1a81-f8a2-453c-803c-37392e613607",
-      "detailsFetchedAt": "2026-12-05T14:32:52.334Z",
+      "detailsFetchedAt": "2026-12-20T10:54:34.999Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -5070,7 +5070,7 @@
       "przedmiotUmowy": "Remont łazienek w budynku Urzędu Miejskiego w Ożarowie Mazowieckim",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/fe196047-cd33-4667-910a-440fe84f9ef6",
-      "detailsFetchedAt": "2026-12-05T14:21:58.852Z",
+      "detailsFetchedAt": "2026-12-20T10:50:15.005Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -5460,7 +5460,7 @@
       "przedmiotUmowy": "Dobudowa oświetlenia ul. Długa od ul. Gołaszewskiej",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/91072e84-237a-4931-b9c2-2587fec3280c",
-      "detailsFetchedAt": "2026-12-05T14:24:31.683Z",
+      "detailsFetchedAt": "2026-12-20T10:50:22.933Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -5590,7 +5590,7 @@
       "przedmiotUmowy": "Zakup wraz z montażem koszy we wsi Duchnice.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/3fd74919-26ce-4655-9e08-cd78ee20744e",
-      "detailsFetchedAt": "2026-12-05T14:27:03.605Z",
+      "detailsFetchedAt": "2026-12-20T10:51:40.937Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -5655,7 +5655,7 @@
       "przedmiotUmowy": "FS Piotrkówek Mały, Strzykuły - Zakup tablic informacyjnych dla wsi Piotrkówek Mały + Strzykuły",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/43bfdb6d-c10b-42e6-98a1-a55b6c7c5069",
-      "detailsFetchedAt": "2026-12-05T14:27:11.466Z",
+      "detailsFetchedAt": "2026-12-20T10:51:41.569Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -5720,7 +5720,7 @@
       "przedmiotUmowy": "FS Gołaszew - Zakup kosza na odpady we wsi Gołaszew",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/4b109ea4-4783-4120-a6e6-b46988f452a5",
-      "detailsFetchedAt": "2026-12-05T14:27:14.679Z",
+      "detailsFetchedAt": "2026-12-20T10:51:42.203Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -5785,7 +5785,7 @@
       "przedmiotUmowy": "Wymiana uszkodzonego słupa oświetlenia ulicznego w miejscowości Wolskie, Gmina Ożarów Mazowiecki.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/7fa486a3-f59f-4e66-87c5-ae608a02da77",
-      "detailsFetchedAt": "2026-12-05T14:27:16.006Z",
+      "detailsFetchedAt": "2026-12-20T10:51:43.464Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -5850,7 +5850,7 @@
       "przedmiotUmowy": "Zlecenie publikacji w prasie w przedmiocie wyciągów z ogłoszeń o przetargach.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/5fb0016b-713d-4950-b812-bf675bc5605a",
-      "detailsFetchedAt": "2026-12-05T14:31:26.608Z",
+      "detailsFetchedAt": "2026-12-20T10:54:23.955Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -5915,7 +5915,7 @@
       "przedmiotUmowy": "Przygotowanie nowego miejsca eksponowania Kapliczki-Chrystus Frasobliwy (wraz z obudową rzeźby i urządzeniem zieleni).",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/14cf9cc9-209a-4242-adc6-1155453aa301",
-      "detailsFetchedAt": "2026-12-05T14:33:02.286Z",
+      "detailsFetchedAt": "2026-12-20T10:55:45.256Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -6890,7 +6890,7 @@
       "przedmiotUmowy": "Naprawa oświetlenia ewakuacyjnego",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/4dfb6dd6-5e60-4a58-bcb5-d5a6a54b1092",
-      "detailsFetchedAt": "2026-12-05T14:27:31.921Z",
+      "detailsFetchedAt": "2026-12-20T10:53:00.412Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -6955,7 +6955,7 @@
       "przedmiotUmowy": "Modernizacja budynków",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/4ff57e0a-e6c2-47ab-8773-07073cc756d4",
-      "detailsFetchedAt": "2026-12-05T14:28:40.974Z",
+      "detailsFetchedAt": "2026-12-20T10:53:02.323Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -7020,7 +7020,7 @@
       "przedmiotUmowy": "Demontaż niesprawnej klimatyzacji i montaż nowej jednostki klimatyzacji szt. 1 w serwerowni Szkoły Podstawowej Nr 1 w Ożarowie Mazowieckim przy ulicy Szkolnej 2.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/3554d1bc-1c49-4f86-b08e-306e77295438",
-      "detailsFetchedAt": "2026-12-05T14:33:04.942Z",
+      "detailsFetchedAt": "2026-12-20T10:55:47.840Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -7085,7 +7085,7 @@
       "przedmiotUmowy": "Wykonanie dwóch banerów oczkowanych",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/2dd7731e-5f39-43f3-9bdb-3abcf5e84621",
-      "detailsFetchedAt": "2026-12-05T14:28:56.268Z",
+      "detailsFetchedAt": "2026-12-20T10:53:06.212Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -7150,7 +7150,7 @@
       "przedmiotUmowy": "Zakup karmy dla kotów.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/4f3509eb-924d-42cf-9e91-855a9818d35d",
-      "detailsFetchedAt": "2026-12-05T14:28:59.258Z",
+      "detailsFetchedAt": "2026-12-20T10:53:06.852Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -7670,7 +7670,7 @@
       "przedmiotUmowy": "Montaż kamer w SP. 1 w Ożarowie Mazowieckim.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/678b122d-be2a-4c99-addb-e48cf68b2a97",
-      "detailsFetchedAt": "2026-12-05T14:31:36.272Z",
+      "detailsFetchedAt": "2026-12-20T10:54:30.578Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -7735,7 +7735,7 @@
       "przedmiotUmowy": "Integracja mieszkańców wsi Macierzysz.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/83b1b2a7-f6b3-414a-a307-d60e36d1c2c8",
-      "detailsFetchedAt": "2026-12-05T14:32:54.958Z",
+      "detailsFetchedAt": "2026-12-20T10:55:42.715Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -8060,7 +8060,7 @@
       "przedmiotUmowy": "Dostawa i montaż oświetlenia w budynku Urzędu Miejskiego nad wejściem.",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/70b1dad3-30f2-4800-805f-bb7112989bf3",
-      "detailsFetchedAt": "2026-12-05T14:21:56.205Z",
+      "detailsFetchedAt": "2026-12-20T10:50:13.731Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -8255,7 +8255,7 @@
       "przedmiotUmowy": "Wykonanie następującej dokumentacji: opinii geotechnicznej oraz kosztorysu inwestorskiego z przedmiarem do uzyskania pozwolenia na montaż agregatu przy ulicy Poznańskiej 165, 05-850 Ożarów Mazowiecki.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/6035e9ff-15ce-4523-9c04-f35f85b9b696",
-      "detailsFetchedAt": "2026-12-05T14:32:52.990Z",
+      "detailsFetchedAt": "2026-12-20T10:54:35.630Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -8710,7 +8710,7 @@
       "przedmiotUmowy": "Rozliczenie podatku akcyzowego",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/2ceb51e3-6466-4e1d-bdea-5337961fb2ef",
-      "detailsFetchedAt": "2026-12-05T14:28:55.594Z",
+      "detailsFetchedAt": "2026-12-20T10:53:05.580Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -8775,7 +8775,7 @@
       "przedmiotUmowy": "Wykonanie trzech banerów oczkowanych.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/edd89458-0d18-43d8-ab7e-a4cddc27819e",
-      "detailsFetchedAt": "2026-12-05T14:28:59.916Z",
+      "detailsFetchedAt": "2026-12-20T10:53:07.497Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -9620,7 +9620,7 @@
       "przedmiotUmowy": "Likwidacja przyłącza gazu",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/3b70f364-aba9-4e43-8488-237b3646567f",
-      "detailsFetchedAt": "2026-12-05T14:28:05.834Z",
+      "detailsFetchedAt": "2026-12-20T10:53:01.048Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -9685,7 +9685,7 @@
       "przedmiotUmowy": "Zlecenie publikacji ogłoszenia w prasie o wywieszeniu wykazów nieruchomości przeznaczonych do najmu i dzierżawy,",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/aeae7b35-d834-4865-9dfd-7569f7756f78",
-      "detailsFetchedAt": "2026-12-05T14:31:38.252Z",
+      "detailsFetchedAt": "2026-12-20T10:54:32.475Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -10205,7 +10205,7 @@
       "przedmiotUmowy": "Wydarzenie w zakresie wspierania i upowszechniania idei samorządowej w tym pobudzenia aktywności obywatelskiej we wsi Święcice ( w tym: Mikołajki dla dzieci, Dzień Babci i Dziadka, Spotkanie mieszkańców)",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/18d5bf84-6717-4b4a-8ce9-a3d29a1eb61c",
-      "detailsFetchedAt": "2026-12-05T14:27:17.334Z",
+      "detailsFetchedAt": "2026-12-20T10:51:44.730Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -10270,7 +10270,7 @@
       "przedmiotUmowy": "Wydarzenie kulturalne mieszkańców wsi Michałówek",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/dd45305d-9b8a-453d-8378-68d91ba98345",
-      "detailsFetchedAt": "2026-12-05T14:27:18.003Z",
+      "detailsFetchedAt": "2026-12-20T10:51:45.364Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -10465,7 +10465,7 @@
       "przedmiotUmowy": "Montażu nowej jednostki klimatyzacji szt. 3 w Szkole Podstawowej w Duchnicach przy ulicy Duchnickiej 25, 05-850 Ożarów Mazowiecki.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/9808c7d6-c852-4924-90dd-c9b907cffdae",
-      "detailsFetchedAt": "2026-12-05T14:32:55.620Z",
+      "detailsFetchedAt": "2026-12-20T10:55:43.360Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -10681,7 +10681,7 @@
       "przedmiotUmowy": "wykonanie huśtawki",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/b9aa86b5-36ff-42cb-be08-3267071d34fb",
-      "detailsFetchedAt": "2026-12-05T14:22:13.354Z",
+      "detailsFetchedAt": "2026-12-20T10:50:19.719Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -10811,7 +10811,7 @@
       "przedmiotUmowy": "Zakup trzech ławek ogrodowych Primario 1, 150 cm.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/30ff2772-9a10-4645-aa1a-4c1adce4d555",
-      "detailsFetchedAt": "2026-12-05T14:24:46.684Z",
+      "detailsFetchedAt": "2026-12-20T10:51:39.045Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -10941,7 +10941,7 @@
       "przedmiotUmowy": "Wykonanie korekty mapy aglomeracji Ożarów Mazowiecki w skali 1: 10 000.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/317df48e-8915-478e-9c83-3e06d2640798",
-      "detailsFetchedAt": "2026-12-05T14:33:02.959Z",
+      "detailsFetchedAt": "2026-12-20T10:55:45.889Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -11201,7 +11201,7 @@
       "przedmiotUmowy": "Wykonanie nawierzchni ze sztucznej trawy na terenie placu rekreacyjnego Płochocin - Wieś, gm. Ożarów Mazowiecki.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/6d5e5506-3e25-4edc-8688-a03f73ce6928",
-      "detailsFetchedAt": "2026-12-05T14:24:45.351Z",
+      "detailsFetchedAt": "2026-12-20T10:51:37.774Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -11266,7 +11266,7 @@
       "przedmiotUmowy": "Wykonanie uszczelnień dachowych",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/a1591751-0746-4340-bbaa-89424782683b",
-      "detailsFetchedAt": "2026-12-05T14:27:26.936Z",
+      "detailsFetchedAt": "2026-12-20T10:51:46.629Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -11331,7 +11331,7 @@
       "przedmiotUmowy": "Zakup i montaż ławki",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/ce2b68b8-af08-4364-8bf3-ead02a381d7c",
-      "detailsFetchedAt": "2026-12-05T14:27:30.607Z",
+      "detailsFetchedAt": "2026-12-20T10:51:47.896Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -11396,7 +11396,7 @@
       "przedmiotUmowy": "wykonanie operatów szacunkowych nieruchomości w celu określenia wartości rynkowej gruntu",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/9ceea205-34e4-4f73-a01d-4882f07ca2b1",
-      "detailsFetchedAt": "2026-12-05T14:28:44.535Z",
+      "detailsFetchedAt": "2026-12-20T10:53:03.611Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -11461,7 +11461,7 @@
       "przedmiotUmowy": "Montaż klimatyzacji",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/a04aedb8-c435-48ca-ad5f-902bdbeab7d8",
-      "detailsFetchedAt": "2026-12-05T14:28:51.811Z",
+      "detailsFetchedAt": "2026-12-20T10:53:04.263Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -11526,7 +11526,7 @@
       "przedmiotUmowy": "Naprawa orynnowania",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/e45c3a1b-ef1a-40b0-84a6-524709666b26",
-      "detailsFetchedAt": "2026-12-05T14:28:54.935Z",
+      "detailsFetchedAt": "2026-12-20T10:53:04.896Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -11916,7 +11916,7 @@
       "przedmiotUmowy": "Wykonanie awaryjnej naprawy przyłącza wodociągowego na terenie przedszkola w Broniszach",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/efd593b1-7c99-49cf-8ba6-4b4f40066c1e",
-      "detailsFetchedAt": "2026-12-05T14:31:19.551Z",
+      "detailsFetchedAt": "2026-12-20T10:53:12.074Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -12176,7 +12176,7 @@
       "przedmiotUmowy": "Dobudowa oświetlenia na ul. Witosa w Ożarowie Mazowieckim.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/65d83ce9-fa2b-4d9d-849c-04f0b1287f57",
-      "detailsFetchedAt": "2026-12-05T14:24:30.346Z",
+      "detailsFetchedAt": "2026-12-20T10:50:21.660Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -12241,7 +12241,7 @@
       "przedmiotUmowy": "Wydruk monografii historycznej \"Dwór Reicherów\"",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/184267d0-f3b9-46e2-b793-7da84e9a97ec",
-      "detailsFetchedAt": "2026-12-05T14:24:36.677Z",
+      "detailsFetchedAt": "2026-12-20T10:50:25.500Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -13346,7 +13346,7 @@
       "przedmiotUmowy": "wykonanie operatu szacunkowego w celu określenia wartości rynkowej",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/7423efe7-76a5-4679-a8e8-017acc60d029",
-      "detailsFetchedAt": "2026-12-05T14:28:41.628Z",
+      "detailsFetchedAt": "2026-12-20T10:53:02.957Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -13411,7 +13411,7 @@
       "przedmiotUmowy": "Zakup mebli i dywanów do Przedszkola.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/d353c174-3d0a-4ea7-afcb-3059fdbd3e86",
-      "detailsFetchedAt": "2026-12-05T14:29:04.059Z",
+      "detailsFetchedAt": "2026-12-20T10:53:08.811Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -13801,7 +13801,7 @@
       "przedmiotUmowy": "Montaż rolet okiennych w SP",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/48718650-f800-497a-889b-9a257a15354a",
-      "detailsFetchedAt": "2026-12-05T14:28:06.489Z",
+      "detailsFetchedAt": "2026-12-20T10:53:01.684Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -14321,7 +14321,7 @@
       "przedmiotUmowy": "Naprawa piłkochwytu w zakresie naprawy linek na boisku w Szkole Podstawowej w Święcicach, ul. Poznańska 541, 05-860 Płochocin.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/1d2e2c7a-c864-4f4e-b90b-be4a6794abaa",
-      "detailsFetchedAt": "2026-12-05T14:31:22.717Z",
+      "detailsFetchedAt": "2026-12-20T10:54:22.690Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -14451,7 +14451,7 @@
       "przedmiotUmowy": "Umowa w sprawie pomocy rzeczowej",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/18f4a229-a709-4082-a72a-c42c6c8b3ced",
-      "detailsFetchedAt": "2026-12-05T14:22:05.224Z",
+      "detailsFetchedAt": "2026-12-20T10:50:18.449Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -15143,7 +15143,7 @@
       "przedmiotUmowy": "Zakup worków \"PUCEK\" z biodegradowalnej folii przeznaczonych na psie odchody.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/a8ae775a-acde-4382-b525-2cab6e86cc64",
-      "detailsFetchedAt": "2026-12-05T14:33:04.283Z",
+      "detailsFetchedAt": "2026-12-20T10:55:47.182Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -15208,7 +15208,7 @@
       "przedmiotUmowy": "Naprawa przecieku rur spustowych orynnowania w Przychodni przy ulicy Konopnicka 9 w Ożarowie Mazowieckim.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/e77eb490-9c91-4560-9524-f2e573747ab6",
-      "detailsFetchedAt": "2026-12-05T14:33:06.258Z",
+      "detailsFetchedAt": "2026-12-20T10:55:49.136Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -15770,7 +15770,7 @@
       "przedmiotUmowy": "naprawa studzienki kanalizacji deszczowej na terenie gminy Ożarów Mazowiecki",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/a94c46aa-efc7-495b-8547-039dd3214ad2",
-      "detailsFetchedAt": "2026-12-05T14:24:33.012Z",
+      "detailsFetchedAt": "2026-12-20T10:50:24.214Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -15835,7 +15835,7 @@
       "przedmiotUmowy": "Dobudowa oświetlenia w miejscowości Święcice.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/ae66f8c4-18c6-4251-b80f-bec21a8e05e3",
-      "detailsFetchedAt": "2026-12-05T14:24:33.684Z",
+      "detailsFetchedAt": "2026-12-20T10:50:24.854Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -15900,7 +15900,7 @@
       "przedmiotUmowy": "Zakup karmy dla kotów wolnożyjących z terenu Gminy Ożarów Mazowiecki.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/83da6326-0966-499b-b17a-efdddba82c2d",
-      "detailsFetchedAt": "2026-12-05T14:33:03.629Z",
+      "detailsFetchedAt": "2026-12-20T10:55:46.524Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -15965,7 +15965,7 @@
       "przedmiotUmowy": "Awaryjne usunięcie przecieku gazu na instalacji w Szkole Podstawowej Nr 1 (Mała Szkoła) w Ożarowie Mazowieckim przy ulicy Szkolnej 3.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/f59c42a5-89ff-42be-86f4-77ef616f55ba",
-      "detailsFetchedAt": "2026-12-05T14:33:14.671Z",
+      "detailsFetchedAt": "2026-12-20T10:55:49.777Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -16355,7 +16355,7 @@
       "przedmiotUmowy": "Utwardzenie terenu z kostki brukowej na terenie SP Duchnice",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/405e667f-328c-4f67-95e5-4f0eb225228c",
-      "detailsFetchedAt": "2026-12-05T14:22:00.197Z",
+      "detailsFetchedAt": "2026-12-20T10:50:16.549Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -16485,7 +16485,7 @@
       "przedmiotUmowy": "Wykonanie koncepcji przebudowy ulicy w Płochocinie",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/abbb801e-5d4b-4de3-b823-9d8a67775a4d",
-      "detailsFetchedAt": "2026-12-05T14:22:12.678Z",
+      "detailsFetchedAt": "2026-12-20T10:50:19.085Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -17330,7 +17330,7 @@
       "przedmiotUmowy": "FS Święcice - wykonanie podbudowy na placu zabaw OSP Święcice",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/036e596e-2d9e-4f4e-a251-961f0dee4cda",
-      "detailsFetchedAt": "2026-12-05T14:21:59.535Z",
+      "detailsFetchedAt": "2026-12-20T10:50:15.678Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -17395,7 +17395,7 @@
       "przedmiotUmowy": "FS Myszczyn : wykonanie nawierzchni bezpiecznej na placu zabaw w miejscowości Myszczyn",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/e113f2b6-2f25-41c5-8e3f-bfd43c0fa29f",
-      "detailsFetchedAt": "2026-12-05T14:22:00.857Z",
+      "detailsFetchedAt": "2026-12-20T10:50:17.182Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -17655,7 +17655,7 @@
       "przedmiotUmowy": "Zlecenie publikacji ogłoszenia w prasie - dotyczy wykazów nieruchomości przeznaczonych do najmu i dzierżawy.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/ef28c48a-d64c-4f68-b713-4089bf36e25c",
-      "detailsFetchedAt": "2026-12-05T14:27:31.262Z",
+      "detailsFetchedAt": "2026-12-20T10:52:59.777Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -18175,7 +18175,7 @@
       "przedmiotUmowy": "Zlecenie publikacji w prasie informacji o wykazie nieruchomości.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/e7a2ea35-235b-4773-ab53-c170b7989c0a",
-      "detailsFetchedAt": "2026-12-05T14:31:30.462Z",
+      "detailsFetchedAt": "2026-12-20T10:54:25.225Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -18955,7 +18955,7 @@
       "przedmiotUmowy": "Dostawa i montaż zbiorników retencyjnych",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/ed29b1ff-6134-491b-bb7b-33bd42067300",
-      "detailsFetchedAt": "2026-12-05T14:24:41.852Z",
+      "detailsFetchedAt": "2026-12-20T10:51:36.513Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -19085,7 +19085,7 @@
       "przedmiotUmowy": "Wykonanie operatów szacunkowych.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/11da613c-f6ed-4a8b-9359-fa475443fe15",
-      "detailsFetchedAt": "2026-12-05T14:29:04.732Z",
+      "detailsFetchedAt": "2026-12-20T10:53:09.464Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -19150,7 +19150,7 @@
       "przedmiotUmowy": "Tyczenie działki nr 66 w obr. Kaputy",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/416b1fcb-26a9-426c-b12d-b35a559ec8d0",
-      "detailsFetchedAt": "2026-12-05T14:29:05.388Z",
+      "detailsFetchedAt": "2026-12-20T10:53:10.130Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -19215,7 +19215,7 @@
       "przedmiotUmowy": "Awaryjne usunięcie przecieku na instalacji ciepłej wody użytkowej oraz dodatkowo przeróbkę podłączenia separatora w Przedszkolu Nr 3 w Ożarowie Mazowieckim przy ulicy Tęczowej 3.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/64a2f476-d4ad-404f-acbc-ef352a9f5ff2",
-      "detailsFetchedAt": "2026-12-05T14:31:27.269Z",
+      "detailsFetchedAt": "2026-12-20T10:54:24.585Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -19670,7 +19670,7 @@
       "przedmiotUmowy": "Wykonanie nawierzchni bezpiecznej plac zabaw w Myszczynie",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/773f0e99-cb36-4e61-b5fd-d3034b921498",
-      "detailsFetchedAt": "2026-12-05T14:21:56.869Z",
+      "detailsFetchedAt": "2026-12-20T10:50:14.369Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -19800,7 +19800,7 @@
       "przedmiotUmowy": "prace polegające na przygotowaniu miejsc do sadzenia roślin na terenie Gminy Ożarów Mazowiecki w ramach budżetu obywatelskiego",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/f508a197-e179-45e7-8190-1aaf072c58c7",
-      "detailsFetchedAt": "2026-12-05T14:29:00.576Z",
+      "detailsFetchedAt": "2026-12-20T10:53:08.165Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -19865,7 +19865,7 @@
       "przedmiotUmowy": "Budowa drogi gminnej nr 410694W ul. Kapuckiej w Ożarowie Mazowieckim",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/dae4f98d-3a12-4d7e-be9a-85deffc1f771",
-      "detailsFetchedAt": "2026-12-05T14:24:46.021Z",
+      "detailsFetchedAt": "2026-12-20T10:51:38.409Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -19930,7 +19930,7 @@
       "przedmiotUmowy": "Awaryjna naprawa przecieku dachu w Przedszkolu przy ulicy Mickiewicza 51 w Ożarowie Mazowieckim.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/b3a15fd7-4962-425a-a0c2-c284490e3916",
-      "detailsFetchedAt": "2026-12-05T14:31:18.889Z",
+      "detailsFetchedAt": "2026-12-20T10:53:11.401Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -19995,7 +19995,7 @@
       "przedmiotUmowy": "Stoły cateringowe.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/bd907334-51f1-4a44-b299-537f81a5d261",
-      "detailsFetchedAt": "2026-12-05T14:31:39.573Z",
+      "detailsFetchedAt": "2026-12-20T10:54:33.738Z",
       "contractors": [
         {
           "kraj": "Polska",
