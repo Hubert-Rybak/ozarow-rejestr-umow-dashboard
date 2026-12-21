@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T10:55:50.419Z",
+  "fetchedAt": "2026-12-21T13:00:11.420Z",
   "source": "https://rejestrumow.gov.pl/api-dp/v1/agreements/search",
   "detailSource": "https://rejestrumow.gov.pl/api-dp/v1/agreement",
   "filter": {
@@ -8,9 +8,9 @@
       "regon": "013271269"
     }
   },
-  "totalElements": 307,
-  "totalMatchingElements": 307,
-  "totalVisibleElements": 307,
+  "totalElements": 313,
+  "totalMatchingElements": 313,
+  "totalVisibleElements": 313,
   "detailsPending": 0,
   "agreements": [
     {
@@ -23,7 +23,7 @@
       "przedmiotUmowy": "prowadzenie, obsługa bieżącego rachunku bankowego",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/7ef7cf4b-4553-4934-8d17-e8e6fc453fc1",
-      "detailsFetchedAt": "2026-12-06T14:25:05.442Z",
+      "detailsFetchedAt": "2026-12-21T12:58:48.244Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -88,7 +88,7 @@
       "przedmiotUmowy": "kompleksowa umowa na wykonywanie obsługi bankowej budżetu gminy",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/971a9296-4b94-4f18-890b-07cde7ee00a6",
-      "detailsFetchedAt": "2026-12-06T14:25:06.142Z",
+      "detailsFetchedAt": "2026-12-21T12:58:49.059Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -348,7 +348,7 @@
       "przedmiotUmowy": "budowa linii zasilającej oświetlenia ulicznego na ulicach Batalionów Chłopskich i Wierzbowej w Szeligach",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/0250a32b-4079-4c32-ae55-270f0dcc1735",
-      "detailsFetchedAt": "2026-12-06T14:24:54.963Z",
+      "detailsFetchedAt": "2026-12-21T12:58:42.482Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -2883,7 +2883,7 @@
       "przedmiotUmowy": "Dostawa energii elektrycznej czynnej dla Gminy Ożarów Mazowiecki na lata 2027 – 2028",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/53b7b970-3d74-4b5b-ab9d-54b267ceb792",
-      "detailsFetchedAt": "2026-12-06T14:25:01.016Z",
+      "detailsFetchedAt": "2026-12-21T12:58:45.961Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -2948,7 +2948,7 @@
       "przedmiotUmowy": "udostępnienie kanału cyfrowego o przepustowości 1G FDX w relacji Urząd Gminy ul. Kolejowa 2 a siedzibą Straży Miejskiej ul. Poznańska 127a.",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/b627e6f2-05d9-4007-9251-f3432a70a589",
-      "detailsFetchedAt": "2026-12-06T14:25:06.916Z",
+      "detailsFetchedAt": "2026-12-21T12:58:50.516Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -3078,7 +3078,7 @@
       "przedmiotUmowy": "Utrzymanie czystości w pomieszczeniach biurowych i sanitarnych Straży Miejskiej w Ożarowie Mazowieckim.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/38a43bad-ead0-42f5-8a6c-b59d08b41d60",
-      "detailsFetchedAt": "2026-12-06T14:27:30.050Z",
+      "detailsFetchedAt": "2026-12-21T13:00:11.415Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -3575,7 +3575,7 @@
       "przedmiotUmowy": "Zakup samochodu ratowniczego dla OSP Święcice",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/2ac0dbe9-862c-4ec4-8662-fc475d5b6183",
-      "detailsFetchedAt": "2026-12-06T14:25:10.657Z",
+      "detailsFetchedAt": "2026-12-21T12:58:52.129Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -3900,7 +3900,7 @@
       "przedmiotUmowy": "Zapewnienie zamawiającemu możliwości korzystania z rozwiązania informatycznego pn. \"System do przeprowadzania wyborów do Młodzieżowej Rady w Ożarowie Mazowieckim, służącego do obsługi Młodzieżowej Rady w Ożarowie Mazowieckim e edycji na rok 2026 , w tym zgłaszania kandydatów i głosowania na nie poprzez sieć Internet.",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/0f65ce1d-dbd9-4520-b65d-59966983f30f",
-      "detailsFetchedAt": "2026-12-06T14:25:11.359Z",
+      "detailsFetchedAt": "2026-12-21T12:58:52.902Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -4680,7 +4680,7 @@
       "przedmiotUmowy": "Oświetlenie przejścia dla pieszych.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/e8bd3156-3f0e-41e2-99bf-cfa6f21c1e4f",
-      "detailsFetchedAt": "2026-12-06T14:24:58.861Z",
+      "detailsFetchedAt": "2026-12-21T12:58:43.871Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -4991,6 +4991,201 @@
         "numerUmowy": "WIiR.7014.314.2026.PW",
         "okres": "1 dzień",
         "dataPublikacji": "01.09.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
+      "idUmowy": "43d9a7e6-8c41-4ff5-908e-856c4c37d3e2",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "24.11.2026",
+      "dataZakonczeniaUmowy": "21.12.2026",
+      "wartoscPrzedmiotuUmowy": 1677.18,
+      "przedmiotUmowy": "doręczanie harmonogramu na odbiór odpadów komunalnych, ulotki edukacyjnej o segregacji oraz ulotki do akcji edukacyjno-informacyjnej dla adresów, gdzie eksploatowana jest instalacja na paliwa stałe nadawanych z Urzędu Miejskiego w Ożarowie Mazowieckim mieszkańcom Gminy Ożarów Mazowiecki",
+      "statusUmowy": "Nieaktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/43d9a7e6-8c41-4ff5-908e-856c4c37d3e2",
+      "detailsFetchedAt": "2026-12-21T12:58:35.577Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Osoba fizyczna",
+          "nazwa": null,
+          "nip": null,
+          "regon": null,
+          "imie": "Elżbieta",
+          "nazwisko": "Cybul",
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": null,
+            "numerNieruchomosci": null,
+            "numerLokalu": null,
+            "wojewodztwo": null,
+            "powiat": null,
+            "gminaMiastoDzielnica": null,
+            "miejscowosc": null,
+            "kodPocztowy": null
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "RK.2150.22.2026",
+        "okres": "22 dni",
+        "dataPublikacji": "21.12.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
+      "idUmowy": "7bef5e58-c883-40ba-89da-84ceac1ad03e",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "24.11.2026",
+      "dataZakonczeniaUmowy": "21.12.2026",
+      "wartoscPrzedmiotuUmowy": 1343.64,
+      "przedmiotUmowy": "Doręczanie harmonogramu na odbiór odpadów komunalnych, ulotki edukacyjnej o segregacji oraz ulotki do akcji edukacyjno-informacyjnej dla adresów, gdzie eksploatowana jest instalacja na paliwa stałe nadawanych z Urzędu Miejskiego w Ożarowie Mazowieckim mieszkańcom Gminy Ożarów Mazowiecki",
+      "statusUmowy": "Nieaktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/7bef5e58-c883-40ba-89da-84ceac1ad03e",
+      "detailsFetchedAt": "2026-12-21T12:58:39.520Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Osoba fizyczna",
+          "nazwa": null,
+          "nip": null,
+          "regon": null,
+          "imie": "Elżbieta",
+          "nazwisko": "Braun",
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": null,
+            "numerNieruchomosci": null,
+            "numerLokalu": null,
+            "wojewodztwo": null,
+            "powiat": null,
+            "gminaMiastoDzielnica": null,
+            "miejscowosc": null,
+            "kodPocztowy": null
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "RK.2150.21.2026",
+        "okres": "22 dni",
+        "dataPublikacji": "21.12.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
+      "idUmowy": "bf79f991-7ea1-468d-8ad1-ab315414c6dd",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "24.11.2026",
+      "dataZakonczeniaUmowy": "21.12.2026",
+      "wartoscPrzedmiotuUmowy": 2844.85,
+      "przedmiotUmowy": "Doręczanie harmonogramu na odbiór odpadów komunalnych, ulotki edukacyjnej o segregacji oraz ulotki do akcji edukacyjno-informacyjnej dla adresów, gdzie eksploatowana jest instalacja na paliwa stałe nadawanych z Urzędu Miejskiego w Ożarowie Mazowieckim mieszkańcom Gminy Ożarów Mazowiecki",
+      "statusUmowy": "Nieaktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/bf79f991-7ea1-468d-8ad1-ab315414c6dd",
+      "detailsFetchedAt": "2026-12-21T12:58:41.088Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Osoba fizyczna",
+          "nazwa": null,
+          "nip": null,
+          "regon": null,
+          "imie": "Bienias",
+          "nazwisko": "Katarzyna",
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": null,
+            "numerNieruchomosci": null,
+            "numerLokalu": null,
+            "wojewodztwo": null,
+            "powiat": null,
+            "gminaMiastoDzielnica": null,
+            "miejscowosc": null,
+            "kodPocztowy": null
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "RK.2150.20.2026",
+        "okres": "22 dni",
+        "dataPublikacji": "21.12.2026",
         "dataModyfikacji": null,
         "finansowanaZeSrodkow": false
       }
@@ -5525,7 +5720,7 @@
       "przedmiotUmowy": "Opracowanie projektu rozbiórki budynków wraz ze specyfikacją techniczną wykonania i odbioru robót, kosztorysem inwestorskim oraz przedmiarem dot. utworzeniem terenów rekreacyjno-edukacyjnych oraz rewitalizacją stawów w Umiastowie - ul. Umiastowska 43, dla dz. nr ew. 20/17 obręb 0023 Umiastów.",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/a541cf43-d31c-442a-bcd6-13931f518b79",
-      "detailsFetchedAt": "2026-12-06T14:24:59.622Z",
+      "detailsFetchedAt": "2026-12-21T12:58:44.567Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -6240,7 +6435,7 @@
       "przedmiotUmowy": "Budowa instalacji zasilania awaryjnego z wykorzystaniem agregatu prądotwórczego przy ul. Poznańskiej 165 w Ożarowie Mazowieckim.",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/5be8334e-f8c8-4aaf-a353-42f624543487",
-      "detailsFetchedAt": "2026-12-06T14:25:04.033Z",
+      "detailsFetchedAt": "2026-12-21T12:58:46.657Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -7800,7 +7995,7 @@
       "przedmiotUmowy": "Świadczenie usługi serwisu eksploatacyjnego oprogramowania komputerowego: (SELWIN, SELWIN_WOJSKO, SELWIN_WYBORY)",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/a22de965-600d-4661-8f61-afbc902cb1c2",
-      "detailsFetchedAt": "2026-12-06T14:25:14.491Z",
+      "detailsFetchedAt": "2026-12-21T13:00:07.833Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -9555,7 +9750,7 @@
       "przedmiotUmowy": "Budowa ujęcia SUW Partyzantów",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/bdc3e8d6-1b24-42d9-a6a0-b4734ccce0b3",
-      "detailsFetchedAt": "2026-12-06T14:25:04.745Z",
+      "detailsFetchedAt": "2026-12-21T12:58:47.352Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -11006,7 +11201,7 @@
       "przedmiotUmowy": "Kompleksowa usługa związana z usuwaniem wyrobów zawierających azbest z terenu Gminy Ożarów Mazowiecki.",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/499a3152-f281-4abd-b6bb-15c481401486",
-      "detailsFetchedAt": "2026-12-06T14:27:29.341Z",
+      "detailsFetchedAt": "2026-12-21T13:00:10.723Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -11591,7 +11786,7 @@
       "przedmiotUmowy": "Wykonanie dodatkowej studzienki wraz z odejściem w miejscowości Wolskie ul. Agrestowa",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/1f793d11-021e-44ec-98d3-b886cacd80e1",
-      "detailsFetchedAt": "2026-12-06T14:27:27.147Z",
+      "detailsFetchedAt": "2026-12-21T13:00:08.537Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -11981,7 +12176,7 @@
       "przedmiotUmowy": "Montaż kamery na placu zabaw przy Szkole Podstawowej w Ożarowie Mazowieckim, Gmina Ożarów Mazowiecki.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/adf3c23d-a1a2-4bd4-a1ae-5598a83ee3e4",
-      "detailsFetchedAt": "2026-12-06T14:24:55.660Z",
+      "detailsFetchedAt": "2026-12-21T12:58:43.176Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -12292,6 +12487,71 @@
         "numerUmowy": "WSS/526/30/2026",
         "okres": "72 dni",
         "dataPublikacji": "06.10.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
+      "idUmowy": "a9bb27e9-f156-482a-ae09-ac7c2ab5cd47",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "11.12.2026",
+      "dataZakonczeniaUmowy": "21.12.2026",
+      "wartoscPrzedmiotuUmowy": 3000,
+      "przedmiotUmowy": "Wykonanie wizualizacji do projektu zagospodarowania/utworzenia terenów rekreacyjno- edukacyjnych wraz z rewitalizacją stawów w Umiastowie.",
+      "statusUmowy": "Nieaktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/a9bb27e9-f156-482a-ae09-ac7c2ab5cd47",
+      "detailsFetchedAt": "2026-12-21T12:58:40.393Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Przedsiębiorca",
+          "nazwa": "OD ZIELENI ARCHITEKT KRAJOBRAZU KATARZYNA BOŻKIEWICZ",
+          "nip": "8371484278",
+          "regon": "525955304",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": "ul. Nalewki",
+            "numerNieruchomosci": "5",
+            "numerLokalu": "71",
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "Warszawa",
+            "gminaMiastoDzielnica": "Śródmieście",
+            "miejscowosc": "Warszawa",
+            "kodPocztowy": "00-187"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "Zlecenie 34/2026",
+        "okres": "6 dni",
+        "dataPublikacji": "21.12.2026",
         "dataModyfikacji": null,
         "finansowanaZeSrodkow": false
       }
@@ -13476,7 +13736,7 @@
       "przedmiotUmowy": "Wydruk banerów",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/9049bfa3-3d91-4428-859c-4f394f8b8dc7",
-      "detailsFetchedAt": "2026-12-06T14:24:54.264Z",
+      "detailsFetchedAt": "2026-12-21T12:58:41.781Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -14549,6 +14809,71 @@
       }
     },
     {
+      "idUmowy": "264a30da-84aa-4d2a-b896-e16d9f0e42d1",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "07.12.2026",
+      "dataZakonczeniaUmowy": "21.12.2026",
+      "wartoscPrzedmiotuUmowy": 5294.44,
+      "przedmiotUmowy": "Zakup karmy dla kotów wolnożyjących z terenu Gminy Ożarów Mazowiecki (realizacja Programu opieki nad zwierzętami bezdomnymi oraz zapobiegania bezdomności zwierząt na terenie Gminy Ożarów Mazowiecki).",
+      "statusUmowy": "Nieaktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/264a30da-84aa-4d2a-b896-e16d9f0e42d1",
+      "detailsFetchedAt": "2026-12-21T12:58:34.881Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Przedsiębiorca",
+          "nazwa": "ZooArt Marek Postrzech, Wyspa Wisła Marek Postrzech",
+          "nip": "9181757897",
+          "regon": "951148396",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": "ul. Wiślana",
+            "numerNieruchomosci": "28A",
+            "numerLokalu": null,
+            "wojewodztwo": "LUBELSKIE",
+            "powiat": "rycki",
+            "gminaMiastoDzielnica": "Dęblin",
+            "miejscowosc": "Dęblin",
+            "kodPocztowy": "08-530"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "Zlecenie 33/2026",
+        "okres": "12 dni",
+        "dataPublikacji": "21.12.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
       "idUmowy": "ab95aece-c607-48c1-84ba-8d33b846c100",
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
@@ -15078,7 +15403,7 @@
       "przedmiotUmowy": "Powtórzenie podobnych usług projektowych do umowy Nr RZP.272.19.35.B.2025 z dnia 08 lipca 2025 r., polegających na przygotowaniu dokumentacji projektowej wraz z uzyskaniem wszelkiej dokumentacji formalno – prawnej umożliwiającej zrealizowanie inwestycji polegającej na: Rozbudowie dróg gminnych ulic Strumykowej, Poprzecznej, Karłowicza w Wolicy – Rozszerzenie umowy podstawowej o rozbudowę projektowanego skrzyżowania drogi gminnej 19KDD oraz ul. Parkowej z drogą wojewódzką nr 700 ulicą Warszawską w związku z uzgodnieniem z MZDW w Warszawie konieczności rozbudowy skrzyżowania celem prawidłowej i bezpiecznej obsługi komunikacyjnej",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/77ef214c-f580-46d7-9161-1332a07d30d9",
-      "detailsFetchedAt": "2026-12-06T14:27:27.898Z",
+      "detailsFetchedAt": "2026-12-21T13:00:09.315Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -17720,7 +18045,7 @@
       "przedmiotUmowy": "Aktualizacja projektu oraz przedmiaru/kosztorysu – ścieżka w zadrzewieniach śródpolnych w miejscowości Kręczki Kaputy i Strzykuły uwzględniając koncepcję budowy drogi gminnej na dz. ewid. nr.6/181 obręb PGR Kręczki Kaputy, 8/143, 8/148, 211 w obrębie PGR Strzykuły z podziałem na etapy.",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/6e7b169d-cc62-49a2-8072-7cb146daaa3a",
-      "detailsFetchedAt": "2026-12-06T14:25:07.615Z",
+      "detailsFetchedAt": "2026-12-21T12:58:51.294Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -18240,7 +18565,7 @@
       "przedmiotUmowy": "Ograniczenie szkód i zagrożeń powodowanych przez bobry na terenie Gminy Ożarów Mazowiecki.",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/f16d1715-1f07-4bf6-9052-edce72ad1153",
-      "detailsFetchedAt": "2026-12-06T14:27:28.642Z",
+      "detailsFetchedAt": "2026-12-21T13:00:10.032Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -18421,6 +18746,71 @@
         "numerUmowy": "3/BO/2026",
         "okres": "5 dni",
         "dataPublikacji": "29.07.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
+      "idUmowy": "66efbff1-9f03-4654-b8a9-b051684082d3",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "02.12.2026",
+      "dataZakonczeniaUmowy": "21.12.2026",
+      "wartoscPrzedmiotuUmowy": 1747.5,
+      "przedmiotUmowy": "zakup 62 500 sztuk worków „PUCEK” z biodegradowalnej folii przeznaczonych na psie odchody.",
+      "statusUmowy": "Nieaktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/66efbff1-9f03-4654-b8a9-b051684082d3",
+      "detailsFetchedAt": "2026-12-21T12:58:36.281Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Przedsiębiorca",
+          "nazwa": "ANCON ANDRZEJ JANIA",
+          "nip": "8521127842",
+          "regon": "810149442",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": "ul. Sarnia",
+            "numerNieruchomosci": "24",
+            "numerLokalu": null,
+            "wojewodztwo": "ZACHODNIOPOMORSKIE",
+            "powiat": "Szczecin",
+            "gminaMiastoDzielnica": "Szczecin",
+            "miejscowosc": "Szczecin",
+            "kodPocztowy": "71-777"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "Zlecenie 32/2026",
+        "okres": "17 dni",
+        "dataPublikacji": "21.12.2026",
         "dataModyfikacji": null,
         "finansowanaZeSrodkow": false
       }
@@ -19020,7 +19410,7 @@
       "przedmiotUmowy": "Szczepienie profilaktyczne przeciwko grypie dla mieszkańców Gminy Ożarów Mazowiecki",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/d5bdf6ce-7dec-494d-8492-62f9447c2a6e",
-      "detailsFetchedAt": "2026-12-06T14:25:00.321Z",
+      "detailsFetchedAt": "2026-12-21T12:58:45.267Z",
       "contractors": [
         {
           "kraj": "Polska",
