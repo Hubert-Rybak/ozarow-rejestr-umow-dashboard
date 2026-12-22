@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T13:00:11.420Z",
+  "fetchedAt": "2026-12-22T12:43:40.277Z",
   "source": "https://rejestrumow.gov.pl/api-dp/v1/agreements/search",
   "detailSource": "https://rejestrumow.gov.pl/api-dp/v1/agreement",
   "filter": {
@@ -8,9 +8,9 @@
       "regon": "013271269"
     }
   },
-  "totalElements": 313,
-  "totalMatchingElements": 313,
-  "totalVisibleElements": 313,
+  "totalElements": 325,
+  "totalMatchingElements": 325,
+  "totalVisibleElements": 325,
   "detailsPending": 0,
   "agreements": [
     {
@@ -413,7 +413,7 @@
       "przedmiotUmowy": "Umowa dzierżawy działki przy ul. Marii Konopnickiej w Ożarowie Mazowieckim z przeznaczeniem pod parking.",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/14a6890d-6b26-4204-973e-f9c134857c61",
-      "detailsFetchedAt": "2026-12-07T16:59:37.040Z",
+      "detailsFetchedAt": "2026-12-22T12:43:36.413Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -3143,7 +3143,7 @@
       "przedmiotUmowy": "Utrzymanie czystości w pomieszczeniach biurowych i sanitarnych Straży Miejskiej w Ożarowie Mazowieckim.",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/7d900b30-447d-486b-8d87-2afb4cad471e",
-      "detailsFetchedAt": "2026-12-07T16:59:35.124Z",
+      "detailsFetchedAt": "2026-12-22T12:43:35.098Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -4030,7 +4030,7 @@
       "przedmiotUmowy": "zapewnienie możliwości korzystania z rozwiązania informatycznego pn. \"system do przeprowadzania wyborów do Młodzieżowej Rady w Ożarowie Mazowieckim\"",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/e9647ab3-b47d-4f24-b70e-1eb0f27b7e38",
-      "detailsFetchedAt": "2026-12-07T16:59:36.400Z",
+      "detailsFetchedAt": "2026-12-22T12:43:35.732Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -4801,6 +4801,136 @@
       }
     },
     {
+      "idUmowy": "6a09c28b-e52d-45ea-9631-bc619fc12616",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "25.11.2026",
+      "dataZakonczeniaUmowy": "22.12.2026",
+      "wartoscPrzedmiotuUmowy": 150,
+      "przedmiotUmowy": "Udział w pracach komisji egzaminacyjnej",
+      "statusUmowy": "Nieaktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/6a09c28b-e52d-45ea-9631-bc619fc12616",
+      "detailsFetchedAt": "2026-12-22T12:42:07.456Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Osoba fizyczna",
+          "nazwa": null,
+          "nip": null,
+          "regon": null,
+          "imie": "Aida",
+          "nazwisko": "Piskorz",
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": null,
+            "numerNieruchomosci": null,
+            "numerLokalu": null,
+            "wojewodztwo": null,
+            "powiat": null,
+            "gminaMiastoDzielnica": null,
+            "miejscowosc": null,
+            "kodPocztowy": null
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "9",
+        "okres": "1 dzień",
+        "dataPublikacji": "22.12.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
+      "idUmowy": "cc34eaf4-421b-49a8-9c6a-7caba45280e8",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "25.11.2026",
+      "dataZakonczeniaUmowy": "22.12.2026",
+      "wartoscPrzedmiotuUmowy": 150,
+      "przedmiotUmowy": "Udział w pracach komisji egzaminacyjnej",
+      "statusUmowy": "Nieaktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/cc34eaf4-421b-49a8-9c6a-7caba45280e8",
+      "detailsFetchedAt": "2026-12-22T12:42:08.105Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Osoba fizyczna",
+          "nazwa": null,
+          "nip": null,
+          "regon": null,
+          "imie": "Renata Halina",
+          "nazwisko": "Salamon",
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": null,
+            "numerNieruchomosci": null,
+            "numerLokalu": null,
+            "wojewodztwo": null,
+            "powiat": null,
+            "gminaMiastoDzielnica": null,
+            "miejscowosc": null,
+            "kodPocztowy": null
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "8",
+        "okres": "1 dzień",
+        "dataPublikacji": "22.12.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
       "idUmowy": "05db161e-5dd4-414f-9f0d-4593f5ead373",
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
@@ -4996,6 +5126,136 @@
       }
     },
     {
+      "idUmowy": "04608f19-5306-4793-abac-8b9b047500bd",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "24.11.2026",
+      "dataZakonczeniaUmowy": "21.12.2026",
+      "wartoscPrzedmiotuUmowy": 2341.36,
+      "przedmiotUmowy": "Doręczenie harmonogramu na odbiór odpadów komunalnych, ulotki edukacyjnej o segregacji oraz ulotki do akcji edukacyjno-informacyjnej dla adresów gdzie eksploatowana jest instalacja na paliwa stałe nadawanych z Urzędu Miejskiego w Ożarowie Mazowieckim mieszkańcom Gminy Ożarów Mazowiecki",
+      "statusUmowy": "Nieaktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/04608f19-5306-4793-abac-8b9b047500bd",
+      "detailsFetchedAt": "2026-12-22T12:42:08.738Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Osoba fizyczna",
+          "nazwa": null,
+          "nip": null,
+          "regon": null,
+          "imie": "Agnieszka",
+          "nazwisko": "Wilczyńska",
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": null,
+            "numerNieruchomosci": null,
+            "numerLokalu": null,
+            "wojewodztwo": null,
+            "powiat": null,
+            "gminaMiastoDzielnica": null,
+            "miejscowosc": null,
+            "kodPocztowy": null
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "RK.2150.30.2026",
+        "okres": "22 dni",
+        "dataPublikacji": "21.12.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
+      "idUmowy": "2771a131-2057-49ba-aa87-49a44e6c1f12",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "24.11.2026",
+      "dataZakonczeniaUmowy": "21.12.2026",
+      "wartoscPrzedmiotuUmowy": 1343.64,
+      "przedmiotUmowy": "Doręczenie harmonogramu na odbiór odpadów komunalnych, ulotki edukacyjnej o segregacji oraz ulotki do akcji edukacyjno-informacyjnej dla adresów gdzie eksploatowana jest instalacja na paliwa stałe nadawanych z Urzędu Miejskiego w Ożarowie Mazowieckim mieszkańcom Gminy Ożarów Mazowiecki",
+      "statusUmowy": "Nieaktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/2771a131-2057-49ba-aa87-49a44e6c1f12",
+      "detailsFetchedAt": "2026-12-22T12:42:09.408Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Osoba fizyczna",
+          "nazwa": null,
+          "nip": null,
+          "regon": null,
+          "imie": "Marcin",
+          "nazwisko": "Stasiowski",
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": null,
+            "numerNieruchomosci": null,
+            "numerLokalu": null,
+            "wojewodztwo": null,
+            "powiat": null,
+            "gminaMiastoDzielnica": null,
+            "miejscowosc": null,
+            "kodPocztowy": null
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "RK.2150.29.2026",
+        "okres": "22 dni",
+        "dataPublikacji": "21.12.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
       "idUmowy": "43d9a7e6-8c41-4ff5-908e-856c4c37d3e2",
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
@@ -5054,6 +5314,331 @@
       ],
       "details": {
         "numerUmowy": "RK.2150.22.2026",
+        "okres": "22 dni",
+        "dataPublikacji": "21.12.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
+      "idUmowy": "45276dc3-f36c-4981-b151-1a1f0132232d",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "24.11.2026",
+      "dataZakonczeniaUmowy": "21.12.2026",
+      "wartoscPrzedmiotuUmowy": 1705.87,
+      "przedmiotUmowy": "Doręczenie harmonogramu na odbiór odpadów komunalnych, ulotki edukacyjnej o segregacji oraz ulotki do akcji edukacyjno-informacyjnej dla adresów gdzie eksploatowana jest instalacja na paliwa stałe nadawanych z Urzędu Miejskiego w Ożarowie Mazowieckim mieszkańcom Gminy Ożarów Mazowiecki",
+      "statusUmowy": "Nieaktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/45276dc3-f36c-4981-b151-1a1f0132232d",
+      "detailsFetchedAt": "2026-12-22T12:42:10.047Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Osoba fizyczna",
+          "nazwa": null,
+          "nip": null,
+          "regon": null,
+          "imie": "Izabella",
+          "nazwisko": "Makowska",
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": null,
+            "numerNieruchomosci": null,
+            "numerLokalu": null,
+            "wojewodztwo": null,
+            "powiat": null,
+            "gminaMiastoDzielnica": null,
+            "miejscowosc": null,
+            "kodPocztowy": null
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "RK.2150.27.2026",
+        "okres": "22 dni",
+        "dataPublikacji": "21.12.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
+      "idUmowy": "49985caa-99e3-4714-a736-e494f05550c9",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "24.11.2026",
+      "dataZakonczeniaUmowy": "21.12.2026",
+      "wartoscPrzedmiotuUmowy": 1729.42,
+      "przedmiotUmowy": "Doręczenie harmonogramu na odbiór odpadów komunalnych, ulotki edukacyjnej o segregacji oraz ulotki do akcji edukacyjno-informacyjnej dla adresów gdzie eksploatowana jest instalacja na paliwa stałe nadawanych z Urzędu Miejskiego w Ożarowie Mazowieckim mieszkańcom Gminy Ożarów Mazowiecki",
+      "statusUmowy": "Nieaktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/49985caa-99e3-4714-a736-e494f05550c9",
+      "detailsFetchedAt": "2026-12-22T12:42:10.677Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Osoba fizyczna",
+          "nazwa": null,
+          "nip": null,
+          "regon": null,
+          "imie": "Brygida",
+          "nazwisko": "Pawłowska",
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": null,
+            "numerNieruchomosci": null,
+            "numerLokalu": null,
+            "wojewodztwo": null,
+            "powiat": null,
+            "gminaMiastoDzielnica": null,
+            "miejscowosc": null,
+            "kodPocztowy": null
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "RK.2150.28.2026",
+        "okres": "22 dni",
+        "dataPublikacji": "21.12.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
+      "idUmowy": "4af9337c-173b-46cd-815e-dbc0d5a8769c",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "24.11.2026",
+      "dataZakonczeniaUmowy": "21.12.2026",
+      "wartoscPrzedmiotuUmowy": 1498.23,
+      "przedmiotUmowy": "Doręczenie harmonogramu na odbiór odpadów komunalnych, ulotki edukacyjnej o segregacji oraz ulotki do akcji edukacyjno-informacyjnej dla adresów gdzie eksploatowana jest instalacja na paliwa stałe nadawanych z Urzędu Miejskiego w Ożarowie Mazowieckim mieszkańcom Gminy Ożarów Mazowiecki",
+      "statusUmowy": "Nieaktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/4af9337c-173b-46cd-815e-dbc0d5a8769c",
+      "detailsFetchedAt": "2026-12-22T12:42:11.307Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Osoba fizyczna",
+          "nazwa": null,
+          "nip": null,
+          "regon": null,
+          "imie": "Jolanta",
+          "nazwisko": "Wodecka",
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": null,
+            "numerNieruchomosci": null,
+            "numerLokalu": null,
+            "wojewodztwo": null,
+            "powiat": null,
+            "gminaMiastoDzielnica": null,
+            "miejscowosc": null,
+            "kodPocztowy": null
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "RK.2150.31.2026",
+        "okres": "22 dni",
+        "dataPublikacji": "21.12.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
+      "idUmowy": "5b5c5d42-2b0a-405d-80cc-742c3dc72a78",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "24.11.2026",
+      "dataZakonczeniaUmowy": "21.12.2026",
+      "wartoscPrzedmiotuUmowy": 1408.96,
+      "przedmiotUmowy": "Doręczenie harmonogramu na odbiór odpadów komunalnych, ulotki edukacyjnej o segregacji oraz ulotki do akcji edukacyjno-informacyjnej dla adresów, gdzie eksploatowana jest instalacja na paliwa stałe nadawanych z Urzędu Miejskiego w Ożarowie Mazowieckim mieszkańcom Gminy Ożarów Mazowiecki",
+      "statusUmowy": "Nieaktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/5b5c5d42-2b0a-405d-80cc-742c3dc72a78",
+      "detailsFetchedAt": "2026-12-22T12:42:11.968Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Osoba fizyczna",
+          "nazwa": null,
+          "nip": null,
+          "regon": null,
+          "imie": "Monika",
+          "nazwisko": "Kozłowska",
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": null,
+            "numerNieruchomosci": null,
+            "numerLokalu": null,
+            "wojewodztwo": null,
+            "powiat": null,
+            "gminaMiastoDzielnica": null,
+            "miejscowosc": null,
+            "kodPocztowy": null
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "RK.2150.26.2026",
+        "okres": "22 dni",
+        "dataPublikacji": "21.12.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
+      "idUmowy": "60e29538-b211-426d-8fec-64e1feb1ebbe",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "24.11.2026",
+      "dataZakonczeniaUmowy": "21.12.2026",
+      "wartoscPrzedmiotuUmowy": 3023.92,
+      "przedmiotUmowy": "Doręczenie harmonogramu na odbiór odpadów komunalnych, ulotki edukacyjnej o segregacji oraz ulotki do akcji edukacyjno-informacyjnej dla adresów, gdzie eksploatowana jest instalacja na paliwa stałe nadawanych z Urzędu Miejskiego w Ożarowie Mazowieckim mieszkańcom Gminy Ożarów Mazowiecki",
+      "statusUmowy": "Nieaktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/60e29538-b211-426d-8fec-64e1feb1ebbe",
+      "detailsFetchedAt": "2026-12-22T12:42:12.772Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Osoba fizyczna",
+          "nazwa": null,
+          "nip": null,
+          "regon": null,
+          "imie": "Małgorzata",
+          "nazwisko": "Kotłowska",
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": null,
+            "numerNieruchomosci": null,
+            "numerLokalu": null,
+            "wojewodztwo": null,
+            "powiat": null,
+            "gminaMiastoDzielnica": null,
+            "miejscowosc": null,
+            "kodPocztowy": null
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "RK.2150.25.2026",
         "okres": "22 dni",
         "dataPublikacji": "21.12.2026",
         "dataModyfikacji": null,
@@ -5126,6 +5711,71 @@
       }
     },
     {
+      "idUmowy": "b925292a-6774-4049-b68d-0cd8cf767223",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "24.11.2026",
+      "dataZakonczeniaUmowy": "21.12.2026",
+      "wartoscPrzedmiotuUmowy": 998.14,
+      "przedmiotUmowy": "Doręczenie harmonogramu na odbiór odpadów komunalnych, ulotki edukacyjnej o segregacji oraz ulotki do akcji edukacyjno-informacyjnej dla adresów gdzie eksploatowana jest instalacja na paliwa stałe nadawanych z Urzędu Miejskiego w Ożarowie Mazowieckim mieszkańcom Gminy Ożarów Mazowiecki",
+      "statusUmowy": "Nieaktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/b925292a-6774-4049-b68d-0cd8cf767223",
+      "detailsFetchedAt": "2026-12-22T12:42:13.404Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Osoba fizyczna",
+          "nazwa": null,
+          "nip": null,
+          "regon": null,
+          "imie": "Agnieszka",
+          "nazwisko": "Dmochowska-Koprzak",
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": null,
+            "numerNieruchomosci": null,
+            "numerLokalu": null,
+            "wojewodztwo": null,
+            "powiat": null,
+            "gminaMiastoDzielnica": null,
+            "miejscowosc": null,
+            "kodPocztowy": null
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "RK.2150.32.2026",
+        "okres": "22 dni",
+        "dataPublikacji": "21.12.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
       "idUmowy": "bf79f991-7ea1-468d-8ad1-ab315414c6dd",
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
@@ -5184,6 +5834,136 @@
       ],
       "details": {
         "numerUmowy": "RK.2150.20.2026",
+        "okres": "22 dni",
+        "dataPublikacji": "21.12.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
+      "idUmowy": "d4c926f0-dd97-46b3-8651-149d81863bd2",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "24.11.2026",
+      "dataZakonczeniaUmowy": "21.12.2026",
+      "wartoscPrzedmiotuUmowy": 2632.67,
+      "przedmiotUmowy": "Doręczenie harmonogramu na odbiór odpadów komunalnych, ulotki edukacyjnej o segregacji oraz ulotki do akcji edukacyjno-informacyjnej dla adresów, gdzie eksploatowana jest instalacja na paliwa stałe nadawanych z Urzędu Miejskiego w Ożarowie Mazowieckim mieszkańcom Gminy Ożarów Mazowiecki",
+      "statusUmowy": "Nieaktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/d4c926f0-dd97-46b3-8651-149d81863bd2",
+      "detailsFetchedAt": "2026-12-22T12:42:14.037Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Osoba fizyczna",
+          "nazwa": null,
+          "nip": null,
+          "regon": null,
+          "imie": "Renata",
+          "nazwisko": "Dubielecka",
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": null,
+            "numerNieruchomosci": null,
+            "numerLokalu": null,
+            "wojewodztwo": null,
+            "powiat": null,
+            "gminaMiastoDzielnica": null,
+            "miejscowosc": null,
+            "kodPocztowy": null
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "RK.2150.23.2026",
+        "okres": "22 dni",
+        "dataPublikacji": "21.12.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
+      "idUmowy": "ebc60311-b1b3-4457-a351-a4a424242d8b",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "24.11.2026",
+      "dataZakonczeniaUmowy": "21.12.2026",
+      "wartoscPrzedmiotuUmowy": 2779.35,
+      "przedmiotUmowy": "Doręczenie harmonogramu na odbiór odpadów komunalnych, ulotki edukacyjnej o segregacji oraz ulotki do akcji edukacyjno-informacyjnej dla adresów, gdzie eksploatowana jest instalacja na paliwa stałe nadawanych z Urzędu Miejskiego w Ożarowie Mazowieckim mieszkańcom Gminy Ożarów Mazowiecki",
+      "statusUmowy": "Nieaktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/ebc60311-b1b3-4457-a351-a4a424242d8b",
+      "detailsFetchedAt": "2026-12-22T12:42:14.670Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Osoba fizyczna",
+          "nazwa": null,
+          "nip": null,
+          "regon": null,
+          "imie": "Agnieszka",
+          "nazwisko": "Jagiełło",
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": null,
+            "numerNieruchomosci": null,
+            "numerLokalu": null,
+            "wojewodztwo": null,
+            "powiat": null,
+            "gminaMiastoDzielnica": null,
+            "miejscowosc": null,
+            "kodPocztowy": null
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "RK.2150.24.2026",
         "okres": "22 dni",
         "dataPublikacji": "21.12.2026",
         "dataModyfikacji": null,
@@ -9095,12 +9875,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "18.12.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "22.12.2026",
       "wartoscPrzedmiotuUmowy": 24031.22,
       "przedmiotUmowy": "Doposażenie sal dydaktycznych w Przedszkolu.",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/1b423aac-0f90-4022-a4ea-b426ebdf0809",
-      "detailsFetchedAt": "2026-12-19T10:46:20.760Z",
+      "detailsFetchedAt": "2026-12-22T12:42:16.714Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -9160,12 +9940,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "18.12.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "22.12.2026",
       "wartoscPrzedmiotuUmowy": 23122.66,
       "przedmiotUmowy": "Doposażenie sal dydaktycznych w Przedszkolu.",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/9823e787-36da-4a5d-a1a1-71ece914f9da",
-      "detailsFetchedAt": "2026-12-19T10:46:22.106Z",
+      "detailsFetchedAt": "2026-12-22T12:42:17.394Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -9360,7 +10140,7 @@
       "przedmiotUmowy": "Wykonanie prac pielęgnacyjnych boisk sportowych w miejscowości Kręczki oraz Ożarów Mazowiecki ul. Poznańska 123.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/7de895de-4ad4-4476-adc2-48d5e5e1e508",
-      "detailsFetchedAt": "2026-12-07T16:59:33.842Z",
+      "detailsFetchedAt": "2026-12-22T12:42:20.630Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -9940,12 +10720,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "17.12.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "22.12.2026",
       "wartoscPrzedmiotuUmowy": 3500,
       "przedmiotUmowy": "Demontaż i montaż szafki gazowej w Przychodni GZPZLO w Ożarowie Mazowieckim przy ulicy Konopnicka 9.",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/9c65e843-151b-46c6-87f6-cfbfdff3d05b",
-      "detailsFetchedAt": "2026-12-19T10:46:22.748Z",
+      "detailsFetchedAt": "2026-12-22T12:42:18.029Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -12241,7 +13021,7 @@
       "przedmiotUmowy": "zlecenie zakupu trzech pakietów Office 2024 Standard",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/efbc153e-8d86-4259-9df7-a2170f5b4747",
-      "detailsFetchedAt": "2026-12-07T16:59:40.878Z",
+      "detailsFetchedAt": "2026-12-22T12:43:40.269Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -12306,7 +13086,7 @@
       "przedmiotUmowy": "Zakup domków dla jeży, wiewiórek oraz karmników dla ptaków.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/51acef3b-8c87-4375-8dec-7dd0afce2ba4",
-      "detailsFetchedAt": "2026-12-07T16:59:32.563Z",
+      "detailsFetchedAt": "2026-12-22T12:42:19.333Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -12691,12 +13471,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "11.12.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "22.12.2026",
       "wartoscPrzedmiotuUmowy": 24800,
       "przedmiotUmowy": "Montaż nowej jednostki klimatyzacji szt. 4 + 1 w Przedszkolu Nr 1 przy ulicy Ożarowskiej 34, 05-850 Ożarów Mazowiecki.",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/31a08723-7199-4bcb-89fa-d460f472de29",
-      "detailsFetchedAt": "2026-12-16T01:11:07.655Z",
+      "detailsFetchedAt": "2026-12-22T12:42:15.326Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -12821,12 +13601,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "11.12.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "22.12.2026",
       "wartoscPrzedmiotuUmowy": 24800,
       "przedmiotUmowy": "Montaż nowej jednostki klimatyzacji szt. 4 + 1 w Przedszkolu Nr 1 przy ulicy Mickiewicza 51, 05-850 Ożarów Mazowiecki.",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/42ebbada-c1bd-4092-971b-2f595680c6b1",
-      "detailsFetchedAt": "2026-12-16T01:11:11.532Z",
+      "detailsFetchedAt": "2026-12-22T12:42:16.019Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -13801,7 +14581,7 @@
       "przedmiotUmowy": "Zakup dębów- realizowany w ramach edukacji ekologicznej dla Szkół Podstawowych z terenu Gminy Ożarów Mazowiecki prowadzonej przez Wydział Ochrony Środowiska i Rolnictwa.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/649d333b-80fd-4aa0-baba-9fc93fe6646c",
-      "detailsFetchedAt": "2026-12-07T16:59:33.203Z",
+      "detailsFetchedAt": "2026-12-22T12:42:19.992Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -14646,7 +15426,7 @@
       "przedmiotUmowy": "udzielenie licencji na oprogramowanie informatyczne E-com oraz aplikacji centralnej, aktualizacji do oprogramowanie, bieżąca obsługa techniczna oprogramowania oraz nadzór nad poprawnym funkcjonowaniem.",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/ed6699a8-9efe-4759-958b-db5f6ec3847a",
-      "detailsFetchedAt": "2026-12-07T16:59:40.241Z",
+      "detailsFetchedAt": "2026-12-22T12:43:39.630Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -15143,7 +15923,7 @@
       "przedmiotUmowy": "Pielęgnacja trawy.",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/a033f026-2a2d-4cda-beba-cef6a949aff6",
-      "detailsFetchedAt": "2026-12-07T16:59:34.482Z",
+      "detailsFetchedAt": "2026-12-22T12:43:34.461Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -15663,7 +16443,7 @@
       "przedmiotUmowy": "Udział jako ekspert w 4 komisjach egzaminacyjnych na nauczyciela mianowanego",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/e7d4a51f-8a94-4d43-9d12-5b447bafb911",
-      "detailsFetchedAt": "2026-12-07T16:59:38.961Z",
+      "detailsFetchedAt": "2026-12-22T12:43:38.310Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -18630,7 +19410,7 @@
       "przedmiotUmowy": "Udział jako ekspert w 27. komisjach egzaminacyjnych na nauczyciela mianowanego",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/a53a4156-a542-4964-b713-5a38c0d7cf73",
-      "detailsFetchedAt": "2026-12-07T16:59:37.680Z",
+      "detailsFetchedAt": "2026-12-22T12:43:37.044Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -18695,7 +19475,7 @@
       "przedmiotUmowy": "Udział jako ekspert w 7. komisjach egzaminacyjnych na nauczyciela mianowanego",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/bd3805db-2401-4e40-b439-7837ea802fb4",
-      "detailsFetchedAt": "2026-12-07T16:59:38.318Z",
+      "detailsFetchedAt": "2026-12-22T12:43:37.677Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -18825,7 +19605,7 @@
       "przedmiotUmowy": "Podział działki dz. 50/1 obr. 0001 w Ożarowie Mazowieckim.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/26d3a0cb-9ec7-42ae-a6ca-791bed866475",
-      "detailsFetchedAt": "2026-12-07T16:59:29.727Z",
+      "detailsFetchedAt": "2026-12-22T12:42:18.660Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -20450,7 +21230,7 @@
       "przedmiotUmowy": "Udział jako ekspert w pracach 32. komisji egzaminacyjnych na nauczyciela mianowanego.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/fd3aaa5a-499b-495d-a82a-2aaf3d0f64a6",
-      "detailsFetchedAt": "2026-12-07T16:59:39.602Z",
+      "detailsFetchedAt": "2026-12-22T12:43:38.940Z",
       "contractors": [
         {
           "kraj": "Polska",
