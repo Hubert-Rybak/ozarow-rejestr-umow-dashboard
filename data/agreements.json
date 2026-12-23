@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T12:43:40.277Z",
+  "fetchedAt": "2026-12-23T12:20:21.572Z",
   "source": "https://rejestrumow.gov.pl/api-dp/v1/agreements/search",
   "detailSource": "https://rejestrumow.gov.pl/api-dp/v1/agreement",
   "filter": {
@@ -8,9 +8,9 @@
       "regon": "013271269"
     }
   },
-  "totalElements": 325,
-  "totalMatchingElements": 325,
-  "totalVisibleElements": 325,
+  "totalElements": 328,
+  "totalMatchingElements": 328,
+  "totalVisibleElements": 328,
   "detailsPending": 0,
   "agreements": [
     {
@@ -218,7 +218,7 @@
       "przedmiotUmowy": "Zastępstwa pracowników etatowych zatrudnionych w Gminnym Punkcie Zbierania Odpadów Problemowych w Umiastowie oraz sprzątanie terenu i czyszczenie kontenerów.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/a5b6f1e6-b93b-41f9-ba7c-cf946fe7e364",
-      "detailsFetchedAt": "2026-12-08T16:43:16.201Z",
+      "detailsFetchedAt": "2026-12-23T12:18:48.669Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -543,7 +543,7 @@
       "przedmiotUmowy": "Świadczenie usług doradztwa prawnego w zakresie bieżącej obsługi prawnej Urzędu Miejskiego w Ożarowie Mazowieckim.",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/2c4bffd8-bc9d-4148-8591-afb301e024d3",
-      "detailsFetchedAt": "2026-12-08T16:43:17.591Z",
+      "detailsFetchedAt": "2026-12-23T12:18:49.953Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -608,7 +608,7 @@
       "przedmiotUmowy": "Świadczenie usług prawnych w zakresie zastępstwa procesowego przed sądami powszechnymi, sądami administracyjnymi i komornikami sądowymi.",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/678f616a-fd27-4af7-b1ca-68034690d10b",
-      "detailsFetchedAt": "2026-12-08T16:43:18.986Z",
+      "detailsFetchedAt": "2026-12-23T12:18:51.216Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -673,7 +673,7 @@
       "przedmiotUmowy": "Świadczenie pomocy prawnej w zakresie usług zastępstwa procesowego Gminy Ożarów Mazowiecki.",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/70f8b798-e344-497d-8f40-c5666432443a",
-      "detailsFetchedAt": "2026-12-08T16:43:19.682Z",
+      "detailsFetchedAt": "2026-12-23T12:18:51.852Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -738,7 +738,7 @@
       "przedmiotUmowy": "Świadczenie pomocy prawnej w zakresie bieżącej obsługi prawnej komórek organizacyjnych Urzędu Gminy w Ożarowie Mazowieckim.",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/8be8acdd-d027-4bc0-a1bd-5e24cee89620",
-      "detailsFetchedAt": "2026-12-08T16:43:20.380Z",
+      "detailsFetchedAt": "2026-12-23T12:18:52.484Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -1908,7 +1908,7 @@
       "przedmiotUmowy": "Budowa odcinka sieci wodociągowej i kanalizacyjnej w Gołaszewie, gmina Ożarów Mazowiecki",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/4ffad579-0f08-4c2c-9598-59ed8e7953e5",
-      "detailsFetchedAt": "2026-12-08T16:44:48.516Z",
+      "detailsFetchedAt": "2026-12-23T12:20:20.296Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -2168,7 +2168,7 @@
       "przedmiotUmowy": "Wykonanie prac w Ołtarzewie, Duchnicach i Józefowie",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/8180a516-bad3-438e-bc15-a3093d49892b",
-      "detailsFetchedAt": "2026-12-08T16:43:23.855Z",
+      "detailsFetchedAt": "2026-12-23T12:18:55.020Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -2818,7 +2818,7 @@
       "przedmiotUmowy": "Dobudowa oświetlenia ul. Żytnia, Gmina Ożarów Mazowiecki.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/96c07399-7157-4353-8307-d6779bb44caa",
-      "detailsFetchedAt": "2026-12-08T16:43:26.856Z",
+      "detailsFetchedAt": "2026-12-23T12:18:57.572Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -4931,6 +4931,71 @@
       }
     },
     {
+      "idUmowy": "dd7ffce9-0cec-4265-a384-7a7ba0caa676",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "25.11.2026",
+      "dataZakonczeniaUmowy": "22.12.2026",
+      "wartoscPrzedmiotuUmowy": 2000,
+      "przedmiotUmowy": "Przeprowadzenie warsztatów filmowo społecznych w ramach projektu Film jako okno na życie.",
+      "statusUmowy": "Nieaktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/dd7ffce9-0cec-4265-a384-7a7ba0caa676",
+      "detailsFetchedAt": "2026-12-23T12:18:46.116Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Osoba fizyczna",
+          "nazwa": null,
+          "nip": null,
+          "regon": null,
+          "imie": "Łukasz",
+          "nazwisko": "Knap",
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": null,
+            "numerNieruchomosci": null,
+            "numerLokalu": null,
+            "wojewodztwo": null,
+            "powiat": null,
+            "gminaMiastoDzielnica": null,
+            "miejscowosc": null,
+            "kodPocztowy": null
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "36c",
+        "okres": "11 dni",
+        "dataPublikacji": "22.12.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
       "idUmowy": "05db161e-5dd4-414f-9f0d-4593f5ead373",
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
@@ -5980,7 +6045,7 @@
       "przedmiotUmowy": "Świadczenie usług ochrony mienia budynków należących do Gminy Ożarów Mazowiecki - ul. Poznańska 165",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/cba61f79-f0e3-4a69-a0c8-a7af4d42c898",
-      "detailsFetchedAt": "2026-12-08T16:43:15.498Z",
+      "detailsFetchedAt": "2026-12-23T12:18:48.034Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -6946,6 +7011,71 @@
       }
     },
     {
+      "idUmowy": "30410109-d329-47f1-8a0f-23f40330d078",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "23.11.2026",
+      "dataZakonczeniaUmowy": "22.12.2026",
+      "wartoscPrzedmiotuUmowy": 6000,
+      "przedmiotUmowy": "Przeprowadzenie warsztatów filmowo-społecznych w ramach projektu: Film jako okno na życie.",
+      "statusUmowy": "Nieaktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/30410109-d329-47f1-8a0f-23f40330d078",
+      "detailsFetchedAt": "2026-12-23T12:18:45.446Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Osoba fizyczna",
+          "nazwa": null,
+          "nip": null,
+          "regon": null,
+          "imie": "Przemysław",
+          "nazwisko": "Gulda",
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": null,
+            "numerNieruchomosci": null,
+            "numerLokalu": null,
+            "wojewodztwo": null,
+            "powiat": null,
+            "gminaMiastoDzielnica": null,
+            "miejscowosc": null,
+            "kodPocztowy": null
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "36b",
+        "okres": "25 dni",
+        "dataPublikacji": "22.12.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
       "idUmowy": "9d28d6b9-9c7e-49f2-aab7-e2d4bfcf914a",
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
@@ -7540,7 +7670,7 @@
       "przedmiotUmowy": "Udrożnienie kanalizacji deszczowej na terenie gminy Ożarów Mazowiecki.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/2711be70-84c7-437e-8bbc-c80988859da7",
-      "detailsFetchedAt": "2026-12-08T16:44:36.246Z",
+      "detailsFetchedAt": "2026-12-23T12:20:11.130Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -7605,7 +7735,7 @@
       "przedmiotUmowy": "Regulacja studni na kanalizacji deszczowej na terenie Gminy Ożarów Mazowiecki.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/79254f72-5256-4c8c-8212-df3d560a5a46",
-      "detailsFetchedAt": "2026-12-08T16:44:37.637Z",
+      "detailsFetchedAt": "2026-12-23T12:20:12.486Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -7670,7 +7800,7 @@
       "przedmiotUmowy": "Przegląd gwarancyjny skate parku w Kręczkach.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/9538e36d-b04a-4a20-86af-74481ee0f415",
-      "detailsFetchedAt": "2026-12-08T16:44:38.332Z",
+      "detailsFetchedAt": "2026-12-23T12:20:13.124Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -7735,7 +7865,7 @@
       "przedmiotUmowy": "Uporządkowanie terenów rekreacyjnych w Płochocinie",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/a3543732-e269-4fb2-82b7-df2e0a320d6c",
-      "detailsFetchedAt": "2026-12-08T16:44:39.027Z",
+      "detailsFetchedAt": "2026-12-23T12:20:13.772Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -8255,7 +8385,7 @@
       "przedmiotUmowy": "Konserwacja placu zabaw",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/a769c034-9e56-4c70-9a4b-b1cdc1219812",
-      "detailsFetchedAt": "2026-12-08T16:43:24.652Z",
+      "detailsFetchedAt": "2026-12-23T12:18:55.651Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -8320,7 +8450,7 @@
       "przedmiotUmowy": "Usunięcie blokad ze studzienek",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/e7f52a71-bbf6-402b-b0c2-9e06010edb62",
-      "detailsFetchedAt": "2026-12-08T16:43:25.347Z",
+      "detailsFetchedAt": "2026-12-23T12:18:56.299Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -8385,7 +8515,7 @@
       "przedmiotUmowy": "Konserwacja placu zabaw",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/126b277a-affc-4bad-b773-bb83ff1105a3",
-      "detailsFetchedAt": "2026-12-08T16:43:26.041Z",
+      "detailsFetchedAt": "2026-12-23T12:18:56.941Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -8450,7 +8580,7 @@
       "przedmiotUmowy": "Naprawa barierek na scenie w Ołtarzewie i naprawa barierek wokół boiska w Ołtarzewie.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/3054a0aa-8dab-44cb-95da-440a4d9c0cc4",
-      "detailsFetchedAt": "2026-12-08T16:43:27.547Z",
+      "detailsFetchedAt": "2026-12-23T12:20:09.848Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -8515,7 +8645,7 @@
       "przedmiotUmowy": "Naprawa i zagęszczenie barierek na mostku w Święcicach",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/63c89307-9899-4ae8-b365-ed4d9bcf06d0",
-      "detailsFetchedAt": "2026-12-08T16:44:35.553Z",
+      "detailsFetchedAt": "2026-12-23T12:20:10.488Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -8580,7 +8710,7 @@
       "przedmiotUmowy": "Remont nawierzchni bezpiecznej z płyt prefabrykowanych EPDM na placu zabaw w Duchnicach.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/e9754312-fb28-43b2-8f5c-b4d8f7f00cca",
-      "detailsFetchedAt": "2026-12-08T16:44:43.647Z",
+      "detailsFetchedAt": "2026-12-23T12:20:15.740Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -8840,7 +8970,7 @@
       "przedmiotUmowy": "Rozbudowa/przebudowa placów zabaw zlokalizowanych na terenie Gminy Ożarów Mazowiecki: 1) Część A - rozbudowie placu zabaw Osiedla Ołtarzew przy ul. Parkowej 2) Część B - przebudowie placu zabaw DK Józefów ul. Fabryczna",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/45e92952-54ce-4004-aa65-2eeaa65c121c",
-      "detailsFetchedAt": "2026-12-08T16:44:49.218Z",
+      "detailsFetchedAt": "2026-12-23T12:20:20.928Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -8970,7 +9100,7 @@
       "przedmiotUmowy": "Dostawa sprzętu niezbędnego do realizacji zadań Ochrony Ludności i Obrony Cywilnej w Gminie Ożarów Mazowiecki: dostawa mobilnej stacji uzdatniania wody",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/0d3c85e4-51c0-407f-91eb-4f14d7fd612e",
-      "detailsFetchedAt": "2026-12-08T16:43:14.097Z",
+      "detailsFetchedAt": "2026-12-23T12:18:46.758Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -9295,7 +9425,7 @@
       "przedmiotUmowy": "Wykonanie inwentaryzacji zieleni na terenie działki nr ew. 61/9 obręb 0023 Umiastów jednostka ewidencyjna 143206_5 Ożarów Mazowiecki w związku z budową boiska szkolnego przy SP Umiastów.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/37ea0a06-53a9-48dc-8e96-a15c1e7426b8",
-      "detailsFetchedAt": "2026-12-08T16:43:23.160Z",
+      "detailsFetchedAt": "2026-12-23T12:18:54.388Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -9555,7 +9685,7 @@
       "przedmiotUmowy": "Usługa polegająca na zaprojektowaniu, wydrukowaniu oraz dostarczeniu kalendarzy książkowych dla Gminy Ożarów Mazowiecki na 2027 rok.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/04e848a2-6096-4118-9687-d4103ce86473",
-      "detailsFetchedAt": "2026-12-08T16:43:16.892Z",
+      "detailsFetchedAt": "2026-12-23T12:18:49.320Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -9620,7 +9750,7 @@
       "przedmiotUmowy": "Zakup 17 sztuk latarniowych dekoracji świątecznych dla Gminy Ożarów Mazowiecki.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/46945705-27ed-4a72-8903-5a80dd353eda",
-      "detailsFetchedAt": "2026-12-08T16:43:18.287Z",
+      "detailsFetchedAt": "2026-12-23T12:18:50.584Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -10075,7 +10205,7 @@
       "przedmiotUmowy": "Zakup dużych, wiszących karmników dla ptaków.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/ac93d975-2ff8-4e45-aa09-16816aa19c7e",
-      "detailsFetchedAt": "2026-12-08T16:43:14.797Z",
+      "detailsFetchedAt": "2026-12-23T12:18:47.395Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -10465,7 +10595,7 @@
       "przedmiotUmowy": "Przegląd roczny placu zabaw na terenie Gminy Ożarów Mazowiecki.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/351248ac-3c45-45fb-9948-3495f42f46f3",
-      "detailsFetchedAt": "2026-12-08T16:44:36.941Z",
+      "detailsFetchedAt": "2026-12-23T12:20:11.774Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -11721,7 +11851,7 @@
       "przedmiotUmowy": "Wykonanie wytyczenia terenu pod kapliczkę Chrystusa Frasobliwego na działce ewid. 2/28 w obrębie PGR Pilaszków",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/d22f862c-819a-48c8-bb60-846e6cf4e038",
-      "detailsFetchedAt": "2026-12-08T16:44:49.916Z",
+      "detailsFetchedAt": "2026-12-23T12:20:21.564Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -12631,7 +12761,7 @@
       "przedmiotUmowy": "Naprawa 2 koszy na Osiedlu Płochocin, naprawa 10szt. ławek w miasteczku ruchu w Płochocinie, naprawa daszku w tablicy informacyjnej na ul. Zaborowskiej",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/6d6a5e29-f765-45f9-994e-3554220970e3",
-      "detailsFetchedAt": "2026-12-08T16:44:45.038Z",
+      "detailsFetchedAt": "2026-12-23T12:20:17.081Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -12696,7 +12826,7 @@
       "przedmiotUmowy": "Montaż 10szt tablic na słupach w Szkole Podstawowej nr 1 w Ożarowie Mazowieckim i Szkole Podstawowej w Płochocinie.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/83445233-c19f-4742-96fe-40487c97537c",
-      "detailsFetchedAt": "2026-12-08T16:44:45.735Z",
+      "detailsFetchedAt": "2026-12-23T12:20:17.728Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -12761,7 +12891,7 @@
       "przedmiotUmowy": "Zakup siedzisk kubełkowych i siedzisk płaskich do huśtawek na placach zabaw.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/bebed2e5-d6a1-4a32-9eb2-7f10c90435cf",
-      "detailsFetchedAt": "2026-12-08T16:44:46.432Z",
+      "detailsFetchedAt": "2026-12-23T12:20:18.358Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -12826,7 +12956,7 @@
       "przedmiotUmowy": "Wykonanie prac polegających na wymianie okienka \"bulaj\" i naprawa ławki i siedziska tyrolki plac zabaw w Ołtarzewie, naprawa zestawu zabawkowego plac zabaw w Wolskich, naprawa linek drabinki i wymiana 4 podestów w zestawie zabawkowym.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/cfc806d1-df74-4f5e-bbcb-b9c11ac53c58",
-      "detailsFetchedAt": "2026-12-08T16:44:47.127Z",
+      "detailsFetchedAt": "2026-12-23T12:20:19.007Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -16053,7 +16183,7 @@
       "przedmiotUmowy": "Remont terenu rekreacyjnego i placu zabaw w Broniszach. -rekonstrukcja piaskownicy - naprawa i odnowienie zjeżdżalni wraz z drabinką - prace wykończeniowe i uporządkowanie terenu",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/6bc5bde2-f1bb-4f67-8282-b423136a0507",
-      "detailsFetchedAt": "2026-12-08T16:44:39.721Z",
+      "detailsFetchedAt": "2026-12-23T12:20:14.438Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -16118,7 +16248,7 @@
       "przedmiotUmowy": "dostawa solanki do tężni solankowej w Ołtarzewie.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/982fbbfd-9146-4188-80d3-0c26613aac30",
-      "detailsFetchedAt": "2026-12-08T16:44:42.950Z",
+      "detailsFetchedAt": "2026-12-23T12:20:15.091Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -16745,7 +16875,7 @@
       "przedmiotUmowy": "Konserwacja altany na placu zabaw oraz ławek we wsi Ołtarzew",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/5929a673-5f86-4bd3-a7bc-1ce9f30d52b9",
-      "detailsFetchedAt": "2026-12-08T16:43:22.465Z",
+      "detailsFetchedAt": "2026-12-23T12:18:53.751Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -17525,7 +17655,7 @@
       "przedmiotUmowy": "udzielenie prawa do korzystania z platformy edukacyjno-informacyjnej \"Bezpieczna JST\"",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/93278305-fdbc-4b8d-9c1a-1cb5e516ff85",
-      "detailsFetchedAt": "2026-12-08T16:43:21.077Z",
+      "detailsFetchedAt": "2026-12-23T12:18:53.120Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -18890,7 +19020,7 @@
       "przedmiotUmowy": "Zadanie remontowe pn.: \"Wykonanie utwardzenia części działki ew. nr 163/8 obręb 0005 Ożarów Mazowiecki, gm. Ożarów Mazowiecki\".",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/07a94272-af47-49a1-9bcd-588f612a68b6",
-      "detailsFetchedAt": "2026-12-08T16:44:47.820Z",
+      "detailsFetchedAt": "2026-12-23T12:20:19.646Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -19526,6 +19656,71 @@
         "numerUmowy": "3/BO/2026",
         "okres": "5 dni",
         "dataPublikacji": "29.07.2026",
+        "dataModyfikacji": null,
+        "finansowanaZeSrodkow": false
+      }
+    },
+    {
+      "idUmowy": "6c4a94a2-f57a-4eba-a807-db0f1d72bd8b",
+      "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+      "regon": "013271269",
+      "dataZawarciaUmowy": "02.12.2026",
+      "dataZakonczeniaUmowy": null,
+      "wartoscPrzedmiotuUmowy": 15000,
+      "przedmiotUmowy": "zastępstwo prawne polegające na reprezentowaniu interesów Zleceniodawcy jako pełnomocnik",
+      "statusUmowy": "Aktywna",
+      "sourceUrl": "https://rejestrumow.gov.pl/umowa/6c4a94a2-f57a-4eba-a807-db0f1d72bd8b",
+      "detailsFetchedAt": "2026-12-23T12:18:44.762Z",
+      "contractors": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "Przedsiębiorca",
+          "nazwa": "Kancelaria Adwokacka Adwokat Jakub Placek",
+          "nip": "8361792469",
+          "regon": "383630112",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": false,
+          "daneAdresowe": {
+            "ulica": "ul. Krakowskie Przedmieście",
+            "numerNieruchomosci": "20/22",
+            "numerLokalu": "3",
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "Warszawa",
+            "gminaMiastoDzielnica": "Śródmieście",
+            "miejscowosc": "Warszawa",
+            "kodPocztowy": "00-325"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "procurers": [
+        {
+          "kraj": "Polska",
+          "rodzaj": "JSFP",
+          "nazwa": "GMINA OŻARÓW MAZOWIECKI",
+          "nip": "1181766202",
+          "regon": "013271269",
+          "imie": null,
+          "nazwisko": null,
+          "czyKonsorcjum": null,
+          "daneAdresowe": {
+            "ulica": "ul. Kolejowa",
+            "numerNieruchomosci": "2",
+            "numerLokalu": null,
+            "wojewodztwo": "MAZOWIECKIE",
+            "powiat": "warszawski zachodni",
+            "gminaMiastoDzielnica": "Ożarów Mazowiecki",
+            "miejscowosc": "Ożarów Mazowiecki",
+            "kodPocztowy": "05-850"
+          },
+          "niejawnoscStrony": null
+        }
+      ],
+      "details": {
+        "numerUmowy": "umowa o świadczenie pomocy prawnej",
+        "okres": null,
+        "dataPublikacji": "23.12.2026",
         "dataModyfikacji": null,
         "finansowanaZeSrodkow": false
       }
@@ -20580,7 +20775,7 @@
       "przedmiotUmowy": "Rozwiezienie 50szt. koszy na terenie Gminy Ożarów Mazowiecki",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/d8f3f76e-38b2-428e-af79-cf105ef88236",
-      "detailsFetchedAt": "2026-12-08T16:44:44.342Z",
+      "detailsFetchedAt": "2026-12-23T12:20:16.429Z",
       "contractors": [
         {
           "kraj": "Polska",
