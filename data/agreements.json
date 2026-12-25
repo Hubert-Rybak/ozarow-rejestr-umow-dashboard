@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T12:27:46.446Z",
+  "fetchedAt": "2026-12-25T12:13:44.555Z",
   "source": "https://rejestrumow.gov.pl/api-dp/v1/agreements/search",
   "detailSource": "https://rejestrumow.gov.pl/api-dp/v1/agreement",
   "filter": {
@@ -478,7 +478,7 @@
       "przedmiotUmowy": "Zlecenie publikacji w prasie informacji o wywieszeniu wykazu nieruchomości przeznaczonych do najmu.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/79840bc1-2f27-4f29-8c2a-42044660b863",
-      "detailsFetchedAt": "2026-12-10T20:52:56.066Z",
+      "detailsFetchedAt": "2026-12-25T12:13:36.549Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -1583,7 +1583,7 @@
       "przedmiotUmowy": "Święto 11 listopada.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/e177df57-3348-47d6-8571-bbcdd2b7b6c7",
-      "detailsFetchedAt": "2026-12-10T20:53:05.307Z",
+      "detailsFetchedAt": "2026-12-25T12:13:43.887Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -2233,7 +2233,7 @@
       "przedmiotUmowy": "Montaż żaluzji i rolet w Przedszkolu nr 3",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/93cf9041-ad1a-43be-9964-16aaf30b45d6",
-      "detailsFetchedAt": "2026-12-10T20:53:03.409Z",
+      "detailsFetchedAt": "2026-12-25T12:13:41.898Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -2298,7 +2298,7 @@
       "przedmiotUmowy": "Uroczystość 11 listopada.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/9f93eac1-1526-4773-b7e2-83223c88ccf2",
-      "detailsFetchedAt": "2026-12-10T20:53:04.671Z",
+      "detailsFetchedAt": "2026-12-25T12:13:43.216Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -3208,7 +3208,7 @@
       "przedmiotUmowy": "Konserwacja wraz z magazynowaniem przydomowych pompowni ścieków na terenie gminy Ożarów Mazowiecki",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/53f044a3-492e-43ca-8e1b-67a95321624e",
-      "detailsFetchedAt": "2026-12-10T20:52:55.391Z",
+      "detailsFetchedAt": "2026-12-25T12:13:35.888Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -7605,7 +7605,7 @@
       "przedmiotUmowy": "Konserwacje-modernizacje placu zabaw we wsi Strzykuły",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/1ba6a31e-611c-419f-9ae2-e57b23fe8be2",
-      "detailsFetchedAt": "2026-12-10T20:53:00.048Z",
+      "detailsFetchedAt": "2026-12-25T12:13:38.548Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -10595,7 +10595,7 @@
       "przedmiotUmowy": "Modernizacja ławek i koszy wokół skate parku w Płochocinie",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/31fc3b8c-1b10-4a29-a24e-a1a2b7516b2a",
-      "detailsFetchedAt": "2026-12-10T20:53:04.040Z",
+      "detailsFetchedAt": "2026-12-25T12:13:42.556Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -11310,7 +11310,7 @@
       "przedmiotUmowy": "Montaż huśtawek miejskich na terenie Miasta i Gminy Ożarów Mazowiecki.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/b69c5482-f0f5-4d3a-9eb9-4a43f3cff697",
-      "detailsFetchedAt": "2026-12-10T20:53:02.145Z",
+      "detailsFetchedAt": "2026-12-25T12:13:40.552Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -15101,7 +15101,7 @@
       "przedmiotUmowy": "Remont gabinetu pielęgniarki.",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/064e219b-8151-4266-a797-25e682b55123",
-      "detailsFetchedAt": "2026-12-10T20:53:02.776Z",
+      "detailsFetchedAt": "2026-12-25T12:13:41.219Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -15556,7 +15556,7 @@
       "przedmiotUmowy": "Zlecenie publikacji w prasie informacji o wykazach nieruchomości przeznaczonych do najmu.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/086493ce-adc4-44b4-8cc6-ff05bea02d55",
-      "detailsFetchedAt": "2026-12-10T20:52:54.758Z",
+      "detailsFetchedAt": "2026-12-25T12:13:35.203Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -15621,7 +15621,7 @@
       "przedmiotUmowy": "Wykonanie audytu i świadectwa charakterystyki energetycznej.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/7d37de33-a964-4724-ba39-acd88a25ca99",
-      "detailsFetchedAt": "2026-12-10T20:52:56.700Z",
+      "detailsFetchedAt": "2026-12-25T12:13:37.221Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -16183,7 +16183,7 @@
       "przedmiotUmowy": "Wydarzenie Mikołajkowe dla sołectwa Bronisze.",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/d39d629e-01df-4b1b-b431-3081d6e2b2e8",
-      "detailsFetchedAt": "2026-12-10T20:52:59.236Z",
+      "detailsFetchedAt": "2026-12-25T12:13:37.882Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -17460,7 +17460,7 @@
       "przedmiotUmowy": "Udrożnienie kanalizacji deszczowej na terenie gminy Ożarów Mazowiecki.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/fd083a4f-e1cc-402c-aa6b-3619c1e6ef6c",
-      "detailsFetchedAt": "2026-12-10T20:53:01.430Z",
+      "detailsFetchedAt": "2026-12-25T12:13:39.889Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -19540,7 +19540,7 @@
       "przedmiotUmowy": "Rekultywacja sadzawki w miejscowości Macierzysz.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/ce96e034-3aee-468e-a425-06b6e7444b77",
-      "detailsFetchedAt": "2026-12-10T20:53:05.941Z",
+      "detailsFetchedAt": "2026-12-25T12:13:44.548Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -20125,7 +20125,7 @@
       "przedmiotUmowy": "Interwencyjna naprawa masą asfaltową , fragmentu drogi ul. Witosa w Ożarowie Mazowieckim",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/8a723a26-382b-46c2-896e-160964d5889c",
-      "detailsFetchedAt": "2026-12-10T20:53:00.798Z",
+      "detailsFetchedAt": "2026-12-25T12:13:39.226Z",
       "contractors": [
         {
           "kraj": "Polska",
