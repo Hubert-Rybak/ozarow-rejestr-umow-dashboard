@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T12:52:15.161Z",
+  "fetchedAt": "2026-12-31T13:07:47.794Z",
   "source": "https://rejestrumow.gov.pl/api-dp/v1/agreements/search",
   "detailSource": "https://rejestrumow.gov.pl/api-dp/v1/agreement",
   "filter": {
@@ -3203,12 +3203,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "27.11.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "31.12.2026",
       "wartoscPrzedmiotuUmowy": 78000,
       "przedmiotUmowy": "Konserwacja wraz z magazynowaniem przydomowych pompowni ścieków na terenie gminy Ożarów Mazowiecki",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/53f044a3-492e-43ca-8e1b-67a95321624e",
-      "detailsFetchedAt": "2026-12-25T12:13:35.888Z",
+      "detailsFetchedAt": "2026-12-31T13:06:29.813Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -6175,7 +6175,7 @@
       "przedmiotUmowy": "Świadczenie usług ochrony mienia budynków należących do Gminy Ożarów Mazowiecki w zakresie usługi monitorowania obiektów wraz z przeglądem i konserwacją systemu",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/0b15d2c7-868f-48de-8e08-33bdf60563d7",
-      "detailsFetchedAt": "2026-12-17T11:40:52.711Z",
+      "detailsFetchedAt": "2026-12-31T13:06:33.101Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -6240,7 +6240,7 @@
       "przedmiotUmowy": "Świadczenie usług ochrony mienia budynków należących do Gminy Ożarów Mazowiecki - pełnienie prewencyjnych czynności ochrony fizycznej mienia stanowiącego własność Zamawiającego na terenie budynku położonego w Ożarowie Mazowieckim przy ul. Konotopskiej 4,",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/15d1dda3-9039-47ff-b891-56484c95c0fe",
-      "detailsFetchedAt": "2026-12-17T11:40:53.372Z",
+      "detailsFetchedAt": "2026-12-31T13:06:33.795Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -6305,7 +6305,7 @@
       "przedmiotUmowy": "Świadczenie usług ochrony mienia budynków należących do Gminy Ożarów Mazowiecki - nadzór wizyjny",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/3aa745d1-b0ad-46d0-adae-8bb70dabdae9",
-      "detailsFetchedAt": "2026-12-17T11:40:54.044Z",
+      "detailsFetchedAt": "2026-12-31T13:06:34.544Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -6370,7 +6370,7 @@
       "przedmiotUmowy": "Świadczenie usług ochrony mienia budynków należących do gminy Ożarów Mazowiecki - pełnienie prewencyjnych czynności ochrony fizycznej mienia stanowiącego własność Zamawiającego na terenie Ożarowskich Basenów Letnich przy ul. Sochaczewskiej 216 w Kręczkach",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/db250788-c032-41f0-8ee2-ee2ec36936e0",
-      "detailsFetchedAt": "2026-12-17T11:40:54.707Z",
+      "detailsFetchedAt": "2026-12-31T13:06:35.282Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -9160,12 +9160,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "20.11.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "31.12.2026",
       "wartoscPrzedmiotuUmowy": 0,
       "przedmiotUmowy": "Przeprowadzenie czterech warsztatów filmowo-społecznych w ramach projektu \"Film jako okno na życie. Warsztaty filmowo-społeczne o męskości i męskich sprawach, nie tylko dla mężczyzn\" w dniach 20.11.2026, 10.12.2026, 13.12.2026 i 19.12.2026.",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/4a6bfab0-f27e-4f4d-94a6-e6e0c3f43d95",
-      "detailsFetchedAt": "2026-12-19T10:46:21.418Z",
+      "detailsFetchedAt": "2026-12-31T13:06:25.660Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -9355,12 +9355,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "20.10.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "31.12.2026",
       "wartoscPrzedmiotuUmowy": 24500,
       "przedmiotUmowy": "Wykonanie szczepień przeciw krztuścowi",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/ffe37694-008e-4cb5-9407-e0bbd0e6f0b9",
-      "detailsFetchedAt": "2026-12-17T11:40:56.025Z",
+      "detailsFetchedAt": "2026-12-31T13:06:21.502Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -9685,7 +9685,7 @@
       "przedmiotUmowy": "FS Konotopa - Nasadzenie i pielęgnacja zieleni we wsi Konotopa.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/d9fbf174-072b-45c9-bb78-3e2f238c5d37",
-      "detailsFetchedAt": "2026-12-17T11:40:59.330Z",
+      "detailsFetchedAt": "2026-12-31T13:07:47.787Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -10070,12 +10070,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "19.10.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "31.12.2026",
       "wartoscPrzedmiotuUmowy": 144592.54,
       "przedmiotUmowy": "Przeprowadzenie 19 pełnych edycji programu pn. \"Poruszające bajki o emocjach\"",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/6dcb2eb5-bdeb-4bc9-a387-1dfe1a5b2ad2",
-      "detailsFetchedAt": "2026-12-18T11:20:03.824Z",
+      "detailsFetchedAt": "2026-12-31T13:06:22.152Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -10335,7 +10335,7 @@
       "przedmiotUmowy": "Wykonanie Projektu Modernizacji boisk",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/b0ea0cb2-2ea4-4312-87d6-2a8c486916d0",
-      "detailsFetchedAt": "2026-12-17T11:40:50.042Z",
+      "detailsFetchedAt": "2026-12-31T13:06:30.445Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -12696,7 +12696,7 @@
       "przedmiotUmowy": "Rozbiórka dwóch budynków przemysłowych wraz z przylegającą infrastrukturą techniczną.",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/e4aac7e4-4013-4f8c-964c-e5bb1b32a01d",
-      "detailsFetchedAt": "2026-12-17T11:40:50.705Z",
+      "detailsFetchedAt": "2026-12-31T13:06:31.092Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -13796,12 +13796,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "12.09.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "31.12.2026",
       "wartoscPrzedmiotuUmowy": 8000,
       "przedmiotUmowy": "Wydruk monografii historycznej \"Dwór Reicherów\"",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/184267d0-f3b9-46e2-b793-7da84e9a97ec",
-      "detailsFetchedAt": "2026-12-20T10:50:25.500Z",
+      "detailsFetchedAt": "2026-12-31T13:06:26.446Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -14256,7 +14256,7 @@
       "przedmiotUmowy": "Awaryjne usunięcie przecieku na instalacji ciepłej wody użytkowej w Przedszkolu w Ożarowie Mazowieckim przy ulicy Hallera 10/8b.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/c8040d8c-6333-4990-9e97-bd183af8d50c",
-      "detailsFetchedAt": "2026-12-17T11:40:51.390Z",
+      "detailsFetchedAt": "2026-12-31T13:06:31.756Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -14321,7 +14321,7 @@
       "przedmiotUmowy": "Wyposażenie sal dydaktycznych.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/d8b34066-cde4-49cc-8c8d-fd1fc49323df",
-      "detailsFetchedAt": "2026-12-17T11:40:52.050Z",
+      "detailsFetchedAt": "2026-12-31T13:06:32.451Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -15296,7 +15296,7 @@
       "przedmiotUmowy": "Podział działki ewid. nr 76/33 obr Duchnice",
       "statusUmowy": "Aktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/8a0dcdbc-1350-48c2-8def-3473f0c3de1d",
-      "detailsFetchedAt": "2026-12-17T11:40:55.365Z",
+      "detailsFetchedAt": "2026-12-31T13:06:35.915Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -17088,12 +17088,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "07.07.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "31.12.2026",
       "wartoscPrzedmiotuUmowy": 600,
       "przedmiotUmowy": "Udział jako ekspert w 4 komisjach egzaminacyjnych na nauczyciela mianowanego",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/e7d4a51f-8a94-4d43-9d12-5b447bafb911",
-      "detailsFetchedAt": "2026-12-22T12:43:38.310Z",
+      "detailsFetchedAt": "2026-12-31T13:06:29.175Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -18305,7 +18305,7 @@
       "przedmiotUmowy": "Koncepcja zagospodarowania działki.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/1250d090-821a-414d-b281-84dbcc66ce3f",
-      "detailsFetchedAt": "2026-12-17T11:40:58.001Z",
+      "detailsFetchedAt": "2026-12-31T13:07:46.521Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -18370,7 +18370,7 @@
       "przedmiotUmowy": "Wykonanie dokumentacji projektowo - kosztorysowej.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/9ef77434-4373-410b-8d46-0e8cea901c2c",
-      "detailsFetchedAt": "2026-12-17T11:40:58.664Z",
+      "detailsFetchedAt": "2026-12-31T13:07:47.154Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -19410,7 +19410,7 @@
       "przedmiotUmowy": "Modernizacja oświetlenia ulicznego w miejscowości Józefów - Pumptrack",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/06021996-55e2-4f53-a437-f6af356a5c73",
-      "detailsFetchedAt": "2026-12-17T11:40:56.686Z",
+      "detailsFetchedAt": "2026-12-31T13:06:36.548Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -19475,7 +19475,7 @@
       "przedmiotUmowy": "Modernizacja szafy oświetlenia ulicznego oraz systemu sterowania w miejscowości Józefów.",
       "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/d4b066e7-d93f-4173-a3bf-bc6a5c69f067",
-      "detailsFetchedAt": "2026-12-17T11:40:57.343Z",
+      "detailsFetchedAt": "2026-12-31T13:07:45.818Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -20185,12 +20185,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "03.07.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "31.12.2026",
       "wartoscPrzedmiotuUmowy": 4050,
       "przedmiotUmowy": "Udział jako ekspert w 27. komisjach egzaminacyjnych na nauczyciela mianowanego",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/a53a4156-a542-4964-b713-5a38c0d7cf73",
-      "detailsFetchedAt": "2026-12-22T12:43:37.044Z",
+      "detailsFetchedAt": "2026-12-31T13:06:27.885Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -20250,12 +20250,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "03.07.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "31.12.2026",
       "wartoscPrzedmiotuUmowy": 1050,
       "przedmiotUmowy": "Udział jako ekspert w 7. komisjach egzaminacyjnych na nauczyciela mianowanego",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/bd3805db-2401-4e40-b439-7837ea802fb4",
-      "detailsFetchedAt": "2026-12-22T12:43:37.677Z",
+      "detailsFetchedAt": "2026-12-31T13:06:28.538Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -20835,12 +20835,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "02.10.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "31.12.2026",
       "wartoscPrzedmiotuUmowy": 32370,
       "przedmiotUmowy": "Przeprowadzenie programu profilaktycznego pod nazwą \"Mów do mnie - tok tu mi\"",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/d699afc7-0e1a-43f8-ba2e-81e2587a5fc8",
-      "detailsFetchedAt": "2026-12-18T11:20:05.182Z",
+      "detailsFetchedAt": "2026-12-31T13:06:22.790Z",
       "contractors": [
         {
           "kraj": "Polska",
@@ -21030,12 +21030,12 @@
       "nazwa": "GMINA OŻARÓW MAZOWIECKI",
       "regon": "013271269",
       "dataZawarciaUmowy": "02.09.2026",
-      "dataZakonczeniaUmowy": null,
+      "dataZakonczeniaUmowy": "31.12.2026",
       "wartoscPrzedmiotuUmowy": 66000,
       "przedmiotUmowy": "Szczepienie profilaktyczne przeciwko grypie dla mieszkańców Gminy Ożarów Mazowiecki",
-      "statusUmowy": "Aktywna",
+      "statusUmowy": "Nieaktywna",
       "sourceUrl": "https://rejestrumow.gov.pl/umowa/d5bdf6ce-7dec-494d-8492-62f9447c2a6e",
-      "detailsFetchedAt": "2026-12-21T12:58:45.267Z",
+      "detailsFetchedAt": "2026-12-31T13:06:27.205Z",
       "contractors": [
         {
           "kraj": "Polska",
